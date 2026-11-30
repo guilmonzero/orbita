@@ -2,7 +2,7 @@
 #EXTINF:-1 GUILMONZERO LISTA TV PLUS - GRATIS - Mi contacto: guilmoncr@yahoo.com - Youtube/Instagram/Twitter/TikTok: @Guilmonzero
 #EXTINF:-1 Para disfrutar de los canales y abrir correctamente, añade esta dirección a la aplicación IPTV PRO una vez instalada, disponible GRATIS en Google Play o bien descargala sin anuncios y completa acá: https//bit.ly/orbitaxpp  Compactible para todos tus dispositivos con Android y Google TV, TVBox, ect... 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kBn99zh/orbi2025.jpg" tvg-chno="01" group-title="Animados | Variado",Órbita by GUILMONZERO | Sigue Actualizando 26.11.26
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kBn99zh/orbi2025.jpg" tvg-chno="01" group-title="Animados | Variado",Órbita by GUILMONZERO | Sigue Actualizando 30.11.26
 https://ia600809.us.archive.org/18/items/orbita-guilmonzero-iptv-gratis-sigue-actualizando_202604/%5B%C3%92rbita%20%40guilmonzero%5D%20IPTV%20Gratis%20-%20Sigue%20Actualizando.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZK4Lv6F0/crimen.jpg" group-title="Animados | Variado",Crímenes Reales | Rakuten TV (ES)
@@ -3308,6 +3308,9 @@ https://59ec5453559f0.streamlock.net/energytvDJ/smil:WEB/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BvsMCsN1/ene-mu.jpg" group-title="Música 🎼",Energy TV | Music (US)
 https://59ec5453559f0.streamlock.net/energytvmusic/smil:WEB/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rw2gqjsM/estac.jpg" group-title="Música 🎼",Estación Z TV | Tumbes (PE)
+https://7.innovatestream.pe:19360/estacioztvtumbes/estacioztvtumbes.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RhVYTH1z/eternalmetal.jpg" group-title="Música 🎼",Eternal Metal (CL)
 https://stmv7.voxtvhd.com.br/eternaltv/eternaltv/playlist.m3u8
 
@@ -3328,6 +3331,9 @@ https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9MGBrdg3/fam.jpg" group-title="Música 🎼",Fama TV | Portugal (PT)
 https://tv2.fastcast4u.com:3310/live/famatvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J726QPGt/fies.jpg" group-title="Música 🎼",Fiesta FM (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/fiestaSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tTbSb9wk/1musru2.jpg" group-title="Música 🎼",First Music | 1 Mus | 1 (RU)
 http://rtmp.one.by:2300
@@ -3504,6 +3510,8 @@ https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gjLqGjmC/maxima3.jpg" group-title="Música 🎼",Maxima TV | Solo Clásicos (PE)
 https://live-evg8.tv360.bitel.com.pe/bitel/maximatv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gjLqGjmC/maxima3.jpg" group-title="Música 🎼",Maxima TV | Solo Clásicos | Opción 2 (PE)
+https://rtmp.eliniktech.com/RadioImperial/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qB3xhq5N/mcm.jpg" group-title="Música 🎼",MCM (UK)
 http://iptv.prosto.tv:7000/ch137/video.m3u8
@@ -3659,8 +3667,10 @@ https://raphls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Hs9XnbbL/p-so.jpg" group-title="Música 🎼",Persiana | Sonati (IR)
 https://sonhls.persiana.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/bwMxt585/perua.jpg" group-title="Música 🎼",Peruanisima TV (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bwMxt585/perua.jpg" group-title="Música 🎼",Peruanisima TV | Huancayo (PE)
 https://live-evg7.tv360.bitel.com.pe/bitel/peruanisimaSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bwMxt585/perua.jpg" group-title="Música 🎼",Peruanisima TV | Huancayo | Opción 2 (PE)
+https://sc3.wasidata.com/Peruanisima_1640/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y9b1NfHq/pid.jpg" group-title="Música 🎼",Pindin TV (PA)
 https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/7.m3u8
@@ -15204,6 +15214,8 @@ https://tv.canala1.com:8081/web/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KctgCpkb/aper.jpg" group-title="Perú",Apergio TV (PE)
 https://vdo.oyotunserver.com/arpegio/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/KctgCpkb/aper.jpg" group-title="Perú",Apergio TV | Opción 2 (PE)
+https://live-evg8.tv360.bitel.com.pe/bitel/arpegiotvSRT-TRA/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RhQBtnm5/apolo.jpg" group-title="Perú",Apolo TV (PE)
 https://183.giatvcdn.com/ssh101/ssh101/uca777/playlist.m3u8
@@ -15273,8 +15285,14 @@ https://cablered.iptvperu.tv:1936/cablered/SRT_cadena/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KYjND3X5/cajamarca2.jpg" group-title="Perú",Cajamarca TV (PE)
 https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zv00Kfmn/ch4.jpg" group-title="Perú",Canal 4 | Lircay (PE)
+https://eu1.servers10.com:8081/8042/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/brJShrR7/CANAL8-CANTA.jpg" group-title="Perú",Canal 8 | Catacaos (PE)
 https://live.obslivestream.com/canal8/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Nfb0V2v8/dub.jpg" group-title="Perú",Canal 9 | Dub TV (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/dubtv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C5VWKhbN/ch30.jpg" group-title="Perú",Canal 30 | Paita Piura (PE)
 https://7.innovatestream.pe:19360/canal30/canal30.m3u8
@@ -15315,9 +15333,18 @@ https://live-evg13.tv360.bitel.com.pe/bitel/chupacatv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bvRWXLx6/cnc-c.jpg" group-title="Perú",CNC | Cajamarca (PE)
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bvRWXLx6/cnc-c.jpg" group-title="Perú",CNC | Cajamarca | Opción 2 (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cnccajamarca/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/90qYjPh2/cnc.jpg" group-title="Perú",CNC Televisión (PE)
 https://srt.grupolimalive.com:8081/cnc/video.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/90qYjPh2/cnc.jpg" group-title="Perú",CNC Televisión | Opción 2 (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cnctvSRT-TRA/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/90qYjPh2/cnc.jpg" group-title="Perú",CNC Televisión | Iquitos (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cnctvSRT-TRA/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Df1BCkmB/cnh.jpg" group-title="Perú",CNH | Canal de Noticia Huánuco [NO 24/7] (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cnhSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7Z42knG3/conect2.jpg" group-title="Perú",Conecta2 (PE)
 https://live.obslivestream.com/conecta2/index.m3u8
@@ -15325,6 +15352,9 @@ https://live.obslivestream.com/conecta2/index.m3u8
 https://sc1.wasidata.com/Conecta2/video.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7Z42knG3/conect2.jpg" group-title="Perú",Conecta2 | Opción 3 (PE)
 https://live-evg16.tv360.bitel.com.pe/bitel/conectado2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/G35D8DVN/cons.jpg" group-title="Perú",Consuelo Star TV (PE)
+https://live-evg7.tv360.bitel.com.pe/bitel/consuelostartvSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26rRYv9j/contactotv.jpg" group-title="Perú",Contacto TV (PE)
 https://live.obslivestream.com/contactotv/index.m3u8
@@ -15342,6 +15372,7 @@ https://video2.lhdserver.es/corporaciontv/live.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RCGzsDnZ/cosi.jpg" group-title="Perú",Cositel | Ica (PE)
 https://stream.radionexcloud.com/CositelTV/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/y8wfxdjH/cositel.jpg" group-title="Perú",Cositel | Juliaca (PE)
 https://live-evg10.tv360.bitel.com.pe/bitel/cositeljuliaca/playlist.m3u8
 
@@ -15388,6 +15419,8 @@ https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9MGTnT7D/cvn.jpg" group-title="Perú",CVN Televisión | Tumbes (PE)
 https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9MGTnT7D/cvn.jpg" group-title="Perú",CVN Televisión | Tumbes | Opción 2 (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cvn/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/k4199Y8K/dac.jpg" group-title="Perú",Dac+ TV (PE)
 https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
@@ -15477,11 +15510,16 @@ https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HLd93KkT/globalp.jpg" group-title="Perú",Global TV | Opción 3 (PE)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/global.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3rs6TtYw/gtvpe.jpg" group-title="Perú",GTV | Pisco (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/gtvpiscoSRT/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SQLNssh6/hoype2.jpg" group-title="Perú",Hoy Perú TV (PE)
 https://live-evg16.tv360.bitel.com.pe/bitel/hoyperutv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5tVcNZ45/huacho.jpg" group-title="Perú",Huacho TV (PE)
 https://tv.huachotv.com/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5tVcNZ45/huacho.jpg" group-title="Perú",Huacho TV | Opción 2 (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/huacho/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gk1Q5d5P/huanta.jpg" group-title="Perú",Huanta TV (PE)
 https://183.giatvcdn.com/ssh101/ssh101/kbuena777/playlist.m3u8
@@ -15493,6 +15531,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/huaralenlineaSRT-TRA/playlist.m3u8
 https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sxwZvKn0/imperial.jpg" group-title="Perú",Imperial TV  | Opción 2 (PE)
 https://cablered.iptvperu.tv:1936/Cablered/imperialtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxwZvKn0/imperial.jpg" group-title="Perú",Imperial TV  | Opción 3 (PE)
+https://sc3.wasidata.com/Imperial_2040/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wjczJ6bW/inka.jpg" group-title="Perú",Inka Visión (PE)
 https://live-evg5.tv360.bitel.com.pe/bitel/inkavision/playlist.m3u8
@@ -15715,6 +15755,9 @@ https://live.obslivestream.com/radionq/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FKTbPNrb/97.jpg" group-title="Perú",Nueva 97 TV | Radio (PE)
 https://183.giatvcdn.com/ssh101/ssh101/radiolanueva97/chunks.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MKMKk52V/nue.jpg" group-title="Perú",Nueva Pichari TV | Radio Zelemag (PE)
+https://7.innovatestream.pe:19360/nuevapicharitv/nuevapicharitv.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZKQxPfDX/nu.jpg" group-title="Perú",Nueva TV | Chanchamayo (PE)
 https://183.giatvcdn.com/ssh101/ssh101/nuevatvchyo/chunks.m3u8
 
@@ -15932,6 +15975,11 @@ https://live-evg7.tv360.bitel.com.pe/bitel/selvatv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MH4kkbzZ/senalp.jpg" group-title="Perú",Señal Perú (PE)
 https://livestream.perucast.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPXFDFRj/sull.jpg" group-title="Perú",Sillustani TV | Ica (PE)
+https://stream.radionexcloud.com/Sillustani/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPXFDFRj/sull.jpg" group-title="Perú",Sillustani TV | Ica | Opción 2 (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cositel/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xjPysTtZ/sistema1.jpg" group-title="Perú",Sistema 1 (PE)
 https://183.giatvcdn.com/ssh101/ssh101/sistema1tv/playlist.m3u8
 
@@ -15949,8 +15997,10 @@ https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/s20jhzSm/solar.jpg" group-title="Perú",Solar TV | Cusco (PE)
 https://stmv2.srvif.com/solartv/solartv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pLVrL6Jz/soltelevision.jpg" group-title="Perú",Sol Televisión (PE)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pLVrL6Jz/soltelevision.jpg" group-title="Perú",Sol Televisión | Trujillo (PE)
 https://video03.logicahost.com.br/soltv/soltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pLVrL6Jz/soltelevision.jpg" group-title="Perú",Sol Televisión | Trujillo | Opción 2 (PE)
+https://live-evg7.tv360.bitel.com.pe/bitel/soltvSRT-TRA/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L5D0qVYS/sul.jpg" group-title="Perú",Sullana TV (PE)
 https://mundial.cpustream.com:8081/sullanatv/tracks-v1a1/mono.m3u8
@@ -15969,9 +16019,9 @@ https://s3.tvdatta.com:3781/live/surtvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CxCDvFnN/tacala.jpg" group-title="Perú",Tacala TV (PE)
 https://live.obslivestream.com/tacalatv/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPzBnvSD/tarapodod.jpg" group-title="Perú",Tarapoto Digital (PE)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPzBnvSD/tarapodod.jpg" group-title="Perú",Tarapoto Televisión (PE)
 https://live.obslivestream.com/actpro/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPzBnvSD/tarapodod.jpg" group-title="Perú",Tarapoto Digital | Opción 2 (PE)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hPzBnvSD/tarapodod.jpg" group-title="Perú",Tarapoto Televisión | Opción 2 (PE)
 https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g07GcgT1/tarp.jpg" group-title="Perú",Tarpuy TV (PE)
@@ -16064,8 +16114,10 @@ https://live-evg8.tv360.bitel.com.pe/bitel/tusamimillonario/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CM4gkHTB/tvbella.jpg" group-title="Perú",TV Bella | Asunción (PE)
 https://s2.tvdatta.com:3687/hybrid/play.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTGLNcHk/COSMOV.jpg" group-title="Perú",TV Cosmos | 15.1 (PE)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTGLNcHk/COSMOV.jpg" group-title="Perú",TV Cosmos | 15.1 | Trujillo (PE)
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTGLNcHk/COSMOV.jpg" group-title="Perú",TV Cosmos | 15.1 | Truijillo | Opción 2 (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/cosmos/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7LWShTXD/tvenli.jpg" group-title="Perú",TV En Linea | Cusco (PE)
 https://srt.tvdatta.com/tvenlinea/index.m3u8
@@ -16146,6 +16198,9 @@ https://7.innovatestream.pe:19360/victoriachachapoyas/victoriachachapoyas.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4dQQgZwk/vigil.jpg" group-title="Perú",Vigil TV (PE)
 https://live-evg11.tv360.bitel.com.pe/bitel/vigiltv/chunks.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jSkSB1LV/viru.jpg" group-title="Perú",Viru Party TV (PE)
+https://live-evg16.tv360.bitel.com.pe/bitel/virupartytvSRT/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2jhBN5bZ/visionsur2.jpg" group-title="Perú",Visión Sur | Arequipa (PE)
 https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2jhBN5bZ/visionsur2.jpg" group-title="Perú",Visión Sur | Arequipa | Opción 2 (PE)
@@ -16191,8 +16246,10 @@ http://187.102.210.46/WILLAX/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DyHHmcd0/woa.jpg" group-title="Perú",Wo Digital (PE)
 https://live-evg10.tv360.bitel.com.pe/bitel/WODigitalSRT/chunks.m3u8 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/LXwLQSjn/yoli.jpg" group-title="Perú",Yoli TV (PE)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/LXwLQSjn/yoli.jpg" group-title="Perú",Yoli TV | Huaraz (PE)
 https://live-evg5.tv360.bitel.com.pe/bitel/yolitvSRT/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/LXwLQSjn/yoli.jpg" group-title="Perú",Yoli TV | Huaraz | Opción 2 (PE)
+https://play.agenciastreaming.com:8081/Yolitv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x1nPrQ6H/ytvica.jpg" group-title="Perú",Y TV | Ica (PE)
 https://stream.radionexcloud.com/YTVIca/tracks-v1a1/mono.ts.m3u8
