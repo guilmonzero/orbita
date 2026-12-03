@@ -704,7 +704,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209163/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJ6PhVBZ/rewind2.jpg" group-title="Animados | Variado",Rewind (CL)
 http://181.78.21.171:8000/play/a09e/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mgs3YqGS/a30-r.jpg" group-title="Animados | Variado",Ridiculous X TV | A30 TV (US)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mgs3YqGS/a30-r.jpg" group-title="Animados | Variado",Ridiculous X TV | 30A TV (US)
 https://30a-tv.com/feeds/vidaa/funnyvideos.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rsxDgnjC/rlo.jpg" group-title="Animados | Variado",RLO | Radio Lado Oscuro TV (CL)
@@ -1950,6 +1951,10 @@ https://jmp2.uk/str-1072.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XvwKp8Tc/chi.jpg" group-title="Deportes | Aventura",Chive TV | Stirr (US)
 https://jmp2.uk/str-6437.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XvFRbXmM/chopper.jpg" group-title="Deportes | Aventura",ChopperTown | Glewed TV (US)
+https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2jK2RmYN/localnow-choppertown.jpg" group-title="Deportes | Aventura",ChopperTown | Local Now (US)
+https://linear-11.frequency.stream/dist/localnow/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XvFRbXmM/chopper.jpg" group-title="Deportes | Aventura",Chopper Town | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-5ef11487d33ab9004048a1d3.m3u8
 
@@ -2107,9 +2112,7 @@ http://104.143.4.5:2080/funroads.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pTn8xr3B/futv.jpg" group-title="Deportes | Aventura",FUTV | HD (CR)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/1074.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pTn8xr3B/futv.jpg" group-title="Deportes | Aventura",FUTV | Opción 2 (CR)
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pTn8xr3B/futv.jpg" group-title="Deportes | Aventura",FUTV | SD (CR)
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zBBLcGd/garagetv.jpg" group-title="Deportes | Aventura",Garage TV (AR)
 https://stream1.sersat.com/hls/garagetv.m3u8
@@ -2121,9 +2124,6 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-63f914bffe2c3d32e1a7929f.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zvFxCNzj/golfp.jpg" group-title="Deportes | Aventura",Golf Pass | Samsung TV Plus (US)
 https://jmp2.uk/stvp-USBB400000145
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZK5WWDzb/Gol-pe.jpg" group-title="Deportes | Aventura",Golperu (PE)
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xCVZnLD0/GOUSA.jpg" group-title="Deportes | Aventura",Go USA | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-60a9d105d162b9002d05a60c.m3u8
@@ -2185,9 +2185,6 @@ https://1840769862.rsc.cdn77.org/FTF/LSN_SCTE.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZYG5yCSw-/laliga.jpg" group-title="Deportes | Aventura",La Liga | Inside (ES)
 https://jmp2.uk/stvp-ESBD3600001Q1
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/2jK2RmYN/localnow-choppertown.jpg" group-title="Deportes | Aventura",Local Now | ChopperTown (US)
-https://linear-11.frequency.stream/dist/localnow/11/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ht7FMSxR/mav.jpg" group-title="Deportes | Aventura",Mav TV (US)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ht7FMSxR/mav.jpg" group-title="Deportes | Aventura",Mav TV | Motorsports Network (UK)
@@ -2353,8 +2350,8 @@ https://jmp2.uk/stvp-USBD2500017XQ
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/j2HBHVBk/prima2.jpg" group-title="Deportes | Aventura",Prima Sport | Chechenia (RU)
 http://92.62.234.223/101/mystream.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/P5zH0Ypv/stirr-pur.jpg" group-title="Deportes | Aventura",Pursuit Up (US)
-https://jmp2.uk/stvp-USBD17000025J
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/P5zH0Ypv/stirr-pur.jpg" group-title="Deportes | Aventura",Pursuit Up | Glewed TV (US)
+https://linear-205.frequency.stream/dist/glewedtv/205/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L8FBQKss/racingx.jpg" group-title="Deportes | Aventura",Racing America TV (US)
 https://racingamerica-plex.amagi.tv/playlist1080p.m3u8
@@ -2470,7 +2467,7 @@ https://tennischannel-int-samsunguk.amagi.tv/playlist.m3u8
 https://jmp2.uk/str-6409.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1XNr7D0d/golf.jpg" group-title="Deportes | Aventura",The Golf Kingdom | 30A TV (US)
-https://30a-tv.com/feeds/720p/53.m3u8
+https://30a-tv.com/feeds/vidaa/golf.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G2mp4JfB/grab.jpg" group-title="Deportes | Aventura",The Grappling Network | Stirr (US)
 https://jmp2.uk/str-5300.m3u8
@@ -2866,6 +2863,8 @@ https://nbculocalfast.akamaized.net/hls/live/2096797/nbcchicago/master.m3u8
 https://jmp2.uk/stvp-USBB2200014DK
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zvznppzn/nbc-news.jpg" group-title="Informativo",NBC | News | Los Angeles (US)
 https://nbcu-nbclosangelesnews-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zvznppzn/nbc-news.jpg" group-title="Informativo",NBC | News | New York (US)
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kq92hsT/nbc-now.jpg" group-title="Informativo",NBC | News | Now | Samsung TV Plus (US)
 https://jmp2.uk/stvp-ESBC400003YM
@@ -5799,10 +5798,11 @@ http://138.121.15.230:9002/CITY-TV/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G21V9j5V/mtv-latino.jpg" group-title="Premium | Latino",MTV | Latino (LATAM)
-http://168.228.44.241:9997/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/G21V9j5V/mtv-latino.jpg" group-title="Premium | Latino",MTV | Latino | Opción 2 (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/680.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/G21V9j5V/mtv-latino.jpg" group-title="Premium | Latino",MTV | Latino | Opción 2 (LATAM)
+http://181.205.130.194:4000/play/a0f0
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G21V9j5V/mtv-latino.jpg" group-title="Premium | Latino",MTV | Latino | Opción 3 (LATAM)
+http://190.61.42.218:9000/play/a00i/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3RMjJ2Qk/mtv-00s.jpg" group-title="Premium | Latino",MTV | 00s (US)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/htNTc0yN/mtv-80s.jpg" group-title="Premium | Latino",MTV | 80s (US)
@@ -5982,6 +5982,9 @@ https://jmp2.uk/stvp-ESAJ3800005C5
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/223.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L4PqNcC3/cr.jpg" group-title="Mas Series 🧟",Crime | 24/7 (US)
 https://jmp2.uk/stvp-USAK3508703A
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1XjfHLPt/crime.jpg" group-title="Mas Series 🧟",Crime & Justice | Glewed TV (US)
+https://linear-474.frequency.stream/dist/glewedtv/474/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8Cjh0cnQ/cuenta.jpg" group-title="Mas Series 🧟",Cuéntame como Paso | RTVE (ES)
 https://jmp2.uk/stvp-ES400002P5
@@ -6486,6 +6489,8 @@ https://jmp2.uk/stvp-USBD12000038K
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pdvLHzhQ/pow.jpg" group-title="Mas Series 🧟",Power Rangers (LATAM)
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kGdf1bgN/prop.jpg" group-title="Mas Series 🧟",Property & Reno | Glewed TV (US)
+https://linear-476.frequency.stream/dist/glewedtv/476/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/K8B1fFR0/fa.jpg" group-title="Mas Series 🧟",¿Qué Culpa Tiene Fatmagül? | Samsung TV Plus (US)
 https://jmp2.uk/stvp-US270000298
@@ -6498,6 +6503,9 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/782.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Jnjjs0gm/ran.jpg" group-title="Mas Series 🧟",Rantaró | Ninja Boy | Rakuten TV (ES)
 https://rantaro-ninja-boy-rakuten-tv-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6432/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QMJLJhbJ/hib.jpg" group-title="Mas Series 🧟",Real Desaster Channel | Glewed TV (US)
+https://linear-475.frequency.stream/dist/glewedtv/475/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/c18gTQLm/rebel.jpg" group-title="Mas Series 🧟",Rebelde | RunTime | Samsung TV Plus (ES)
 https://jmp2.uk/stvp-ES3600001Y7
@@ -14040,23 +14048,23 @@ https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Boston (US)
 https://dai.google.com/linear/hls/event/dHA193vxQ_WqZNVoC-W5MA/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Chicago (US)
-https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Colorado (US)
-https://cbsn-den.cbsnstream.cbsnews.com/out/v1/2e49baf2906244ecb01b07d9885fbe7a/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Detroit (US)
-https://cbsn-det.cbsnstream.cbsnews.com/out/v1/169f5c001bc74fa7a179b19c20fea069/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Los Angeles (US)
-https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Miami (US)
-https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8
+https://lineup.cbsivideo.com/playout/8796731e-7ce7-4bcf-bb04-41ef5a969c62/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Minnesota (US)
-https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | New York (US)
-https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Philadelphia (US)
-https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Pittsburgh (US)
-https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Sacramento (US)
 https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Texas (US)
@@ -14082,12 +14090,14 @@ https://jmp2.uk/stvp-USBD7000145C
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MGz0pyb0/cw.jpg" group-title="Estados Unidos",CW | New York (US)
 
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DycjL40w/date.jpg" group-title="Estados Unidos",Dateline (US)
 https://jmp2.uk/stvp-ESBD3700001S0
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qd8kLjmj/dealornodeal.jpg" group-title="Estados Unidos",Deal or No Deal | Pluto TV (US)
 http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5e9debf8c881310007d7bde1/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/j5Tq4R75/dm.jpg" group-title="Estados Unidos",DeFiance Media | Glewed TV (US)
+https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/N0zP4nzN/dry.jpg" group-title="Estados Unidos",Dry Bar Comedy (US)
 https://jmp2.uk/stvp-USAJ30000039U
@@ -14099,11 +14109,16 @@ http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qRpKCV42/discovery-channel.jpg" group-title="Estados Unidos",Discovery (US)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fyV3J1C4/ESPN1.jpg" group-title="Estados Unidos",ESPN (US)
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2SH8FdSc/estrellagames.jpg" group-title="Estados Unidos",Estrella Games | Distro TV (US)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00567-estrellamedia-estrellagames-distrotv/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/t4xX47Q3/estrellatv.jpg" group-title="Estados Unidos",Estrella TV (US)
 https://estrellatv-oando.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1yg8K38/et.jpg" group-title="Estados Unidos",ET | Entertainment Tonight (US)
 https://dai.google.com/linear/hls/event/xrVrJYTmTfitfXBQfeZByQ/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W1yg8K38/et.jpg" group-title="Estados Unidos",ET | Entertainment Tonight | Opción 2 (US)
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Pr8cGZMJ/failarmy.jpg" group-title="Estados Unidos",FailArmy | 1 (US)
 https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakuten.tv&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_classification=0&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.gam_correlator=&ads.gdpr_consent=&ads.market=es&ads.os_language=&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.rtv_content_id=5552&ads.rtv_content_language=eng&ads.rtvid=271859&ads.streaming_id=de81e47a-3685-458d-bef5-9e38d39763d2&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel=1160
@@ -14224,8 +14239,7 @@ http://198.58.104.90:8989/natgeo/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XNDFDgJ0/natgeowild.jpg" group-title="Estados Unidos",National Geographic | Wild (US)
 http://198.58.104.90:8989/natgeowild/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqScDzw1/nbc-us.jpg" group-title="Estados Unidos",NBC | New York (US)
-https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqScDzw1/nbc-us.jpg" group-title="Estados Unidos",NBC (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/c40vSK5N/outdoor.jpg" group-title="Estados Unidos",Outdoor Channel (US)
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
@@ -14303,6 +14317,9 @@ https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FHSdVs81/tfh.jpg" group-title="Estados Unidos",Trailers From Hell (US)
 https://bec-trailersfromhell-1-us.plex.wurl.tv/4300.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tgT80wGw/thu.jpg" group-title="Estados Unidos",True History | Glewed TV (US)
+https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/LXyPTjWg/Trutv.jpg" group-title="Estados Unidos",Tru TV (US)
 
@@ -14691,9 +14708,6 @@ https://stream.oursnetworktv.com/latin/encoder29/chunklist_w55221258.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G2YbKRG6/efek.jpg" group-title="México",Efekto TV (MX)
 https://cdn.jwplayer.com/manifests/bez1terN.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Bn1xZZwH/estrellagames.jpg" group-title="México",Estrella Games (MX)
-https://estrella-games-oando.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jqNCtB28/expresa.jpg" group-title="México",Expresa TV (MX)
 https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
