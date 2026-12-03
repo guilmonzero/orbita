@@ -4006,10 +4006,12 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-6329474265c8569187176338.m3u8
 https://jmp2.uk/stvp-GBBD19000026B
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26ZNkDFq/tracelatina.jpg" group-title="Música 🎼",Trace | Latina (UK)
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/trace-latina/encrypted.m3u8
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/cCx40L6M/traceurban.jpg" group-title="Música 🎼",Trace | Urban (UK)
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCx40L6M/traceurban.jpg" group-title="Música 🎼",Trace | Urban | Opción 2 (UK)
+https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QMD6ywgS/tropical.jpg" group-title="Música 🎼",Tropical Moon | A Son de Salsa (PA)
 https://sistemastr.tropicalmoonmedia.com:443/live/D8E123ACA054EF85B153C354A481A406/6.m3u8
