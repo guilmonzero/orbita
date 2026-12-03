@@ -33,8 +33,8 @@ https://jmp2.uk/plu-631fb6be21b7440007b9f606.m3u8
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-64e6e2f04a5e9b4cedc6d52b" tvg-logo="https://i.postimg.cc/MTtc7LPc/cinehorror.jpg" group-title="Animados | Variado",Plex | Cine de Horror (LATAM)
 https://jmp2.uk/plex-608049aefa2b8ae93c2c3a63-64e6e2f04a5e9b4cedc6d52b.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/BbMHk1bs/Horror.jpg" group-title="Animados | Variado",Horror by Alter | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/acac036c-181a-413a-a102-cd294c83320d/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BbMHk1bs/Horror.jpg" group-title="Animados | Variado",Horror by Alter | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/c12f35bf-6465-4e44-b5f7-04ec645689c7/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26jpmPTk/hor.jpg" group-title="Animados | Variado",Horror TV (US)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/93dc292b-cbcf-4988-ab97-94feced4c14b/manifest.m3u8
@@ -123,7 +123,7 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-63eecb32ac23d1ee072087cb.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g2ffxPZC/afv-espanol.jpg" group-title="Animados | Variado",AFV | Español (LATAM)
 
-#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-5ef11486d33ab9004048a1cd" tvg-logo="https://i.postimg.cc/wMP2FMQ5/alway.jpg" group-title="Animados | Variado",Always Funny | Tubi (US)
+#EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-5ef11486d33ab9004048a1cd" tvg-logo="https://i.postimg.cc/wMP2FMQ5/alway.jpg" group-title="Animados | Variado",Always Funny | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/6181c031-9a68-4206-b0e6-7655f96ab6bc/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qxh6XsYC/alp.jpg" group-title="Animados | Variado",Alpha TV (AR)
@@ -552,8 +552,8 @@ https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6qSKDhPG/morbidotv.jpg" group-title="Animados | Variado",Mórbido TV (LATAM)
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PfByWHvH/mrbeast.jpg" group-title="Animados | Variado",Mr. Beast | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/cf8b86e9-932a-4454-99c5-32169b6a330f/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PfByWHvH/mrbeast.jpg" group-title="Animados | Variado",Mr. Beast | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/e8f55e68-0e26-44f2-afac-c132218b4ce9/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kMVQ97WX/mtvus.jpg" group-title="Animados | Variado",MTV (US)
 http://198.58.104.90:8989/mtv/index.m3u8
@@ -1020,8 +1020,8 @@ https://jmp2.uk/stvp-USBA3800002KI
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zB3bW1jZ/bbc-an.jpg" group-title="Cultura | Educativo 🪐",Antiques Roadshow | BBC | Samsung TV Plus (UK)
 https://jmp2.uk/stvp-USBC600018CF
-#EXTINF:-1 tvg-logo="https://i.ibb.co/C56PjYG/antiq.jpg" group-title="Cultura | Educativo 🪐",Antiques Roadshow Trip | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/b42ac280-5300-4db0-8a63-2ec2e52c5b5c/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C56PjYG/antiq.jpg" group-title="Cultura | Educativo 🪐",Antiques Roadshow Trip | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/994b51f6-77bc-4b0f-8dae-89ac99278d1c/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/76Xv7Kc4/arte.jpg" group-title="Cultura | Educativo 🪐",Arte (FR)
 
@@ -1041,7 +1041,7 @@ https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8
 https://jmp2.uk/stvp-US3700006XE
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ThMdGXTW/bbc-ea.jpg" group-title="Cultura | Educativo 🪐",BBC | Earth | LG (US)
 https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ThMdGXTW/bbc-ea.jpg" group-title="Cultura | Educativo 🪐",BBC | Earth | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ThMdGXTW/bbc-ea.jpg" group-title="Cultura | Educativo 🪐",BBC | Earth | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/88810cb1-e91e-4f19-870b-513ffc9a39cb/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NGV5rVSm/bbc-f.jpg" group-title="Cultura | Educativo 🪐",BBC | Food | Vizio (US)
 https://d74d877d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDRm9vZF9ITFM/playlist.m3u8
@@ -1130,7 +1130,7 @@ https://lb.giatvcdn.com/07/ushba55/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPyrLyxv/cor3.jpg" group-title="Cultura | Educativo 🪐",Coreografía | 8 | Artistica (RU)
 https://lb.giatvcdn.com/07/ushba73/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YcwWmHV/courtb.jpg" group-title="Cultura | Educativo 🪐",Court TV | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YcwWmHV/courtb.jpg" group-title="Cultura | Educativo 🪐",Court TV | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/a0044921-4b6f-4e55-bf67-d51471db8b3f/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YcwWmHV/courtb.jpg" group-title="Cultura | Educativo 🪐",Court TV | Samsung TV Plus (US)
 https://jmp2.uk/stvp-USBA34000049Z
@@ -1165,7 +1165,7 @@ https://jmp2.uk/stvp-CHBD1400001NP
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PfR1JKsq/curio2.jpg" group-title="Cultura | Educativo 🪐",Curiosity | Now (DE)
 https://jmp2.uk/stvp-DEBA3300014CV
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KmXwD2J/date.jpg" group-title="Cultura | Educativo 🪐",Dateline 24/7 | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KmXwD2J/date.jpg" group-title="Cultura | Educativo 🪐",Dateline 24/7 | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/c33ee7ce-d9dc-41cd-8960-815637099a65/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DmVvmx6B/dw.jpg" group-title="Cultura | Educativo 🪐",Deutsche Welle | Aleman (DE)
@@ -1250,7 +1250,7 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-foxsoul-vizio/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zB6q2WXB/free-sa.jpg" group-title="Cultura | Educativo 🪐",Free TV | Saber Mas (LATAM)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01024-olympusat-sabermas-ono/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/VQLNFZm/garde.jpg" group-title="Cultura | Educativo 🪐",Gardening with Monty Don | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VQLNFZm/garde.jpg" group-title="Cultura | Educativo 🪐",Gardening with Monty Don | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/d91152d3-557b-4e9e-a7b9-73e0246f826d/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/cHwQWkTN/genb.jpg" group-title="Cultura | Educativo 🪐",GenB | Stirr (US)
@@ -1350,8 +1350,8 @@ https://jmp2.uk/stvp-ESBC4700002TD
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3rcc7f0t/lovep.jpg" group-title="Cultura | Educativo 🪐",Love The Planet (UK)
 https://jmp2.uk/stvp-GBBD500001F5
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KGJBv5r/lovenature.jpg" group-title="Cultura | Educativo 🪐",Love Nature (US)
-https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/KGJBv5r/lovenature.jpg" group-title="Cultura | Educativo 🪐",Love Nature | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/470abd8a-dea0-41a1-98bc-bf7f98671ab5/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MHT3HfRc/Lovenature4k.jpg" group-title="Cultura | Educativo 🪐",Love Nature | 4K (US)
 https://d18dyiwu97wm6q.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/LoveNature4K2-prod/playlist.m3u8
 
@@ -1639,9 +1639,6 @@ https://timeline-samsung-uk.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1z074G9V/today.jpg" group-title="Cultura | Educativo 🪐",Todays Homeowner (US)
 https://janson-todayshomeowner-1-eu.vidaa.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wMWrzZL/total.jpg" group-title="Cultura | Educativo 🪐",Total Crime | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/b062c287-a170-47df-99e4-f5dcd441ee59/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/D0jNYPVr/4ktra.jpg" group-title="Cultura | Educativo 🪐",Travel 4K | Stirr (US)
 https://jmp2.uk/str-5734.m3u8
@@ -1987,8 +1984,8 @@ https://30a-tv.com/darcizzle.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnBm1n2S/dazn-2.jpg" group-title="Deportes | Aventura",DAZN | 2 (US)
 
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/9bhf4sJ/dan.jpg" group-title="Deportes | Aventura",DAZN | Ringside | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9bhf4sJ/dan.jpg" group-title="Deportes | Aventura",DAZN | Ringside | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/c92d028f-fd29-4925-9c4d-271bfe4262ec/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kGHLfnPq/dc.jpg" group-title="Deportes | Aventura",DG | Deporte Guaymense (MX)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=5090
@@ -2060,9 +2057,6 @@ https://jmp2.uk/str-1549.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mDjdKm6V/f1.jpg" group-title="Deportes | Aventura",F1 TV | Fórmula 1 (US)
 https://is.gd/rVSZEu?US600011Q2.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/cw6MTph/fan.jpg" group-title="Deportes | Aventura",FanDuel TV | Extra | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/3312659c-e461-4651-b0e6-f27fbfa998fd/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/y80PcNmk/fb.jpg" group-title="Deportes | Aventura",FBTV (TR)
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 
@@ -2098,7 +2092,7 @@ http://200.115.120.1:8000/play/ca041/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J4FLLj09/foxs2mxp.jpg" group-title="Deportes | Aventura",FOX Sports | Premium (MX)
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/cTn1bXx/fubo.jpg" group-title="Deportes | Aventura",Fubo Sports Network | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cTn1bXx/fubo.jpg" group-title="Deportes | Aventura",Fubo Sports Network | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/d8c035df-1076-4aa6-8628-da2ec80781f9/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xC5FY3wm/fueltv.jpg" group-title="Deportes | Aventura",Fuel TV (US)
@@ -2285,8 +2279,8 @@ https://jmp2.uk/str-5726.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sg561WhB/nfl-channel.jpg" group-title="Deportes | Aventura",NFL | Channel | Pluto TV (US)
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/sg561WhB/nfl-channel.jpg" group-title="Deportes | Aventura",NFL | Channel | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/4237973e-9e8c-4ec6-95b3-b7363ce39470/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sg561WhB/nfl-channel.jpg" group-title="Deportes | Aventura",NFL | Channel | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/79123cfa-756c-4d5e-9f66-26755a4cd5c8/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BQ2yJcnj/nfl.jpg" group-title="Deportes | Aventura",NFL Network (US)
 
@@ -2481,7 +2475,7 @@ https://30a-tv.com/feeds/720p/53.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/G2mp4JfB/grab.jpg" group-title="Deportes | Aventura",The Grappling Network | Stirr (US)
 https://jmp2.uk/str-5300.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/GhcjCQmy/NBA.jpg" group-title="Deportes | Aventura",The NBA Channel | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/GhcjCQmy/NBA.jpg" group-title="Deportes | Aventura",The NBA Channel | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/553b8d5e-fd2a-4a61-bdfa-73b34c299d75/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vZY5KtM6/tigo.jpg" group-title="Deportes | Aventura",Tigo Sports (GT)
@@ -2495,10 +2489,10 @@ https://jmp2.uk/stvp-USBB1000001XP
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1R6QxkXh/barcatv.jpg" group-title="Deportes | Aventura",Top Barça (ES)
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8?ads_amagi_channel=941&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_ppid=&ads_rtv_content_id=6347&ads_rtv_content_language=spa&ads_rtvid=271859&ads_streaming_id=869d4565-0f69-4160-9ee7-987fc19cde93&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/J4qDhBjc/topg.jpg" group-title="Deportes | Aventura",Top Gear | BBC | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J4qDhBjc/topg.jpg" group-title="Deportes | Aventura",Top Gear | BBC | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/6d84d716-66f1-4f2d-8978-d0a6b99500ed/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xhhyHkZ/tr.jpg" group-title="Deportes | Aventura",Top Rank Classics | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xhhyHkZ/tr.jpg" group-title="Deportes | Aventura",Top Rank Classics | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/2a18fa03-db06-4f39-96c7-1751a3857698/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sX5FdLzh/tor.jpg" group-title="Deportes | Aventura",Torque | Samsung TV Plus (US)
@@ -2544,9 +2538,6 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BvQ7R2Vx/VALPARAISPORTING.jpg" group-title="Deportes | Aventura",Valparaiso Sporting (CL)
 https://unlimited1-cl-isp.dps.live/sportinghd/sportinghd.smil/sportinghd/livestream2/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3whzJFvg/vix-eventos.jpg" group-title="Deportes | Aventura",Vix | Eventos Deportivos (MX)
-https://linear-439.frequency.stream/439/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zk5BKWh/vsin.jpg" group-title="Deportes | Aventura",Vsin | Vegas Stats & Information Network (US)
 https://vsin-sgrewind.streamguys1.com/scte/live-2k/playlist.m3u8
@@ -2879,7 +2870,7 @@ https://nbcu-nbclosangelesnews-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kq92hsT/nbc-now.jpg" group-title="Informativo",NBC | News | Now | Samsung TV Plus (US)
 https://jmp2.uk/stvp-ESBC400003YM
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kq92hsT/nbc-now.jpg" group-title="Informativo",NBC | News | Now | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kq92hsT/nbc-now.jpg" group-title="Informativo",NBC | News | Now | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/df3e4d3f-fb37-4cf0-8bdb-ec9035d41d3b/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zGfcvYX5/negociostv.jpg" group-title="Informativo",Negocios TV (ES)
@@ -2887,8 +2878,8 @@ https://streaming013.gestec-video.com/hls/negociostv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zGfcvYX5/negociostv.jpg" group-title="Informativo",Negocios TV | Opción 2 | Samsung TV Plus (ES)
 https://jmp2.uk/stvp-ESBD3400001AA
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZhtXbhb/new12.jpg" group-title="Informativo",News 12 | New York | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/97fbb992-c212-4164-8406-abb6f731e517/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZhtXbhb/new12.jpg" group-title="Informativo",News 12 | New York | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/3b3697be-6add-4564-abb1-9358014f2d3a/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QMyVFM8w/newsm.jpg" group-title="Informativo",Newsmax2 (US)
 https://newsmax-samsungus.amagi.tv/playlist.m3u8
@@ -3905,9 +3896,6 @@ https://video2.lhdserver.es/siscomtv/live.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T2tbFsch/skyf.jpg" group-title="Música 🎼",Sky Folk | Macedonia (MK)
 https://eu.live.skyfolk.mk/live.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Música 🎼",Sol TV (PE)
-https://5790d294af2dc.streamlock.net:443/streamtv/streamtv/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7hw9b5Lx/solm.jpg" group-title="Música 🎼",Sol Música (ES)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 
@@ -4278,9 +4266,6 @@ https://cinemaone-abscbn-ono.amagi.tv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1sjLZ4L/canalclaro.jpg" group-title="Películas | Series",Canal Claro | Pluto TV (LATAM)
 https://jmp2.uk/plu-68224482c5d53e1351aaf2f2.m3u8
 
-#EXTINF:-1 tvg-id="US2200005Y2" tvg-logo="https://i.postimg.cc/GpZQ1LkH/vix.jpg" group-title="Películas | Series",Canal Vix (LATAM)
-https://jmp2.uk/stvp-US2200005Y2
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3xVq3R8X/canel.jpg" group-title="Películas | Series",Canela TV (LATAM)
 https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/playlist.m3u8?rights_holder_id=canela-tv2&user_id=&vip=186.32.216.161&ic=IAB1-7&content_livestream=1&app_bundle=canela.tv&app_name=CanelaTV&app_store_url=NA&dnt=0&did=02e27c44-b3ec-4523-9c12-e9b90380087a&url=https://www.canela.tv/player/channel/canela-tv2&us_privacy=null_us_privacy&ifa_type=NA&lmt=NA&device_language=es&coppa=0
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qqkBGkdw/canela-3.jpg" group-title="Películas | Series",Canela TV | 2 (ES)
@@ -4363,7 +4348,7 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/179.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/XvDhzDzK/cineenes.jpg" group-title="Películas | Series",Cine en Español | Plex (LATAM)
 https://jmp2.uk/plex-608049aefa2b8ae93c2c3a63-64e6e46f27a915f9b5184e9a.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4NWM8sLh/cinees.jpg" group-title="Películas | Series",Cine | Estrella TV | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4NWM8sLh/cinees.jpg" group-title="Películas | Series",Cine | Estrella TV | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/3900e8be-5992-4e76-9d58-9f858bee83a2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pXfgHJwk/cinefri.jpg" group-title="Películas | Series",Cine Friki (ES)
 https://jmp2.uk/stvp-ESBD800001RJ
@@ -4401,12 +4386,12 @@ https://5d00db0e0fcd5.streamlock.net/7062/7062/.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Gm9nghNx/cinero.jpg" group-title="Películas | Series",Cine Romantico | Samsung TV Plus (LATAM)
 https://jmp2.uk/stvp-USBA3800001E0
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/DykW04q7/cinevault.jpg" group-title="Películas | Series",Cinevault | 80s | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/ea1ab5d1-f554-4f6b-b03f-2611fcd94257/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/GhF4y3QG/cinevaultc.jpg" group-title="Películas | Series",Cinevault | Classics | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/9ab6d1a7-9ab7-4281-8fde-e067ca002830/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/g2Gnq9S5/cinevaultw.jpg" group-title="Películas | Series",Cinevault | Westerns | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/72b8dd6b-391b-401c-a3e4-03f9c29555c8/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/DykW04q7/cinevault.jpg" group-title="Películas | Series",Cinevault | 80s | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/15fe77d7-34df-4384-8180-8c30103139a4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/GhF4y3QG/cinevaultc.jpg" group-title="Películas | Series",Cinevault | Classics | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/bc5e92ba-e53c-460e-ad8d-28e31445abf9/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g2Gnq9S5/cinevaultw.jpg" group-title="Películas | Series",Cinevault | Westerns | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/d2895ecc-d556-481f-bc6f-db71b5366b40/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Rhw2b3jN/cinew.jpg" group-title="Películas | Series",Cine Western | Samsung TV Plus (ES)
 https://jmp2.uk/stvp-ES2300005G7
@@ -4514,9 +4499,9 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=5625
 https://jmp2.uk/stvp-CAAJ2700014EE
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Gpx4fRdQ/film-a.jpg" group-title="Películas | Series",FilmRise | Anime | Samsung TV Plus (US)
 https://jmp2.uk/stvp-US3500004M7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/925VPC0/film-r.jpg" group-title="Películas | Series",FilmRise | Black TV | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/925VPC0/film-r.jpg" group-title="Películas | Series",FilmRise | Black TV | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/da01f337-3ba0-4b43-b675-b0f155153fb0/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/925VPC0/film-r.jpg" group-title="Películas | Series",FilmRise | Black TV | Canada | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/925VPC0/film-r.jpg" group-title="Películas | Series",FilmRise | Black TV | Canada | Tubi [Abre con VLC] (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1X4NHR4T/filmr-cl.jpg" group-title="Películas | Series",FilmRise | Classic | Samsung TV Plus (CA)
 https://jmp2.uk/stvp-CAAJ2700008QA
@@ -4524,9 +4509,9 @@ https://jmp2.uk/stvp-CAAJ2700008QA
 https://jmp2.uk/stvp-ES2600001MC
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3RnjKbPX/filmr-free2.jpg" group-title="Películas | Series",FilmRise | Free Movies | Samsung TV Plus (CA)
 https://jmp2.uk/stvp-CAAJ40000077N
-#EXTINF:-1 tvg-logo="https://i.ibb.co/j43QptG/film-h.jpg" group-title="Películas | Series",FilmRise | Horror | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j43QptG/film-h.jpg" group-title="Películas | Series",FilmRise | Horror | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/4c82889c-7b9c-4f06-bc61-8f18fd23a49a/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/j43QptG/film-h.jpg" group-title="Películas | Series",FilmRise | Horror | Canada | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j43QptG/film-h.jpg" group-title="Películas | Series",FilmRise | Horror | Canada | Tubi [Abre con VLC] (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NMnPbMp2/filmr-cr.jpg" group-title="Películas | Series",FilmRise | True Crime | Samsung TV Plus (CA)
 https://jmp2.uk/stvp-CAAJ27000079E
@@ -4606,7 +4591,7 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-60db63d29ec966002c9ea6f0.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPWn3hJQ/mave.jpg" group-title="Películas | Series",Maverick Black Cinema | Samsung TV Plus (US)
 https://jmp2.uk/stvp-USAJ3000007MT
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/TPWn3hJQ/mave.jpg" group-title="Películas | Series",Maverick Black Cinema | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TPWn3hJQ/mave.jpg" group-title="Películas | Series",Maverick Black Cinema | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/f266b19b-a2b7-4e81-af7d-97915077cff3/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Nfszq3VG/max.jpg" group-title="Películas | Series",Max (LATAM)
@@ -4891,13 +4876,13 @@ https://televisa-televisa-1-it.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4x7jGdXX/tln2.jpg" group-title="Películas | Series",TLN | Novelas | Televisa (LATAM)
 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pTsQS2FS/todoc.jpg" group-title="Películas | Series",Todo Cine | Tubi (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pTsQS2FS/todoc.jpg" group-title="Películas | Series",Todo Cine | Tubi [Abre con VLC] (LATAM)
 https://live-manifest.production-public.tubi.io/live/d45a25a1-b1f2-42cc-81c8-5315806420d8/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4d5bzXk0/todon.jpg" group-title="Películas | Series",Todo Novelas (LATAM)
 https://jmp2.uk/stvp-ESBC43000013T
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/mktsHR2F/todono.jpg" group-title="Películas | Series",Todo Novelas | Más Pasiones | Tubi (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mktsHR2F/todono.jpg" group-title="Películas | Series",Todo Novelas | Más Pasiones | Tubi [Abre con VLC] (LATAM)
 https://live-manifest.production-public.tubi.io/live/67689dff-49e1-4e3e-bc75-2b2e4aa68acf/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zfgMftjZ/todop.jpg" group-title="Películas | Series",Todo Pasión | Samsung TV Plus (ES)
@@ -4966,57 +4951,49 @@ https://jmp2.uk/stvp-ESBC2700012RP
 https://jmp2.uk/stvp-ESBC2700011AZ
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zx3ck0w/vix-cineo.jpg" group-title="Películas | Series",Vix | Cine Oro (MX)
-https://jmp2.uk/stvp-USBD2700005KL
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Rqrpggxf/vix-cine.jpg" group-title="Películas | Series",Vix | Cine Retro (MX)
-https://jmp2.uk/stvp-USBD2500022U5
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jjndGjpb/vix-ga.jpg" group-title="Películas | Series",Vix | Galanes (MX)
-https://jmp2.uk/stvp-USBD2700002DU
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJdP3Jry/vix-gran.jpg" group-title="Películas | Series",Vix | Grandes Parejas (MX)
-https://jmp2.uk/stvp-USBC2100012EJ
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YCYR2jHc/vix-ja2.jpg" group-title="Películas | Series",Vix | Jaja (MX)
-https://jmp2.uk/stvp-USBC2100010OS
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wj83kgCb/vix-novelas.jpg" group-title="Películas | Series",Vix | Novelas de Romance (MX)
-https://jmp2.uk/stvp-USBB44000099N
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13v462Q8/vix-re.jpg" group-title="Películas | Series",Vix | Rebelde (MX)
-https://jmp2.uk/stvp-USBD1700018II
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw4G6xpB/vix-vi.jpg" group-title="Películas | Series",Vix | Villanos de Pareja (MX)
-https://jmp2.uk/stvp-USBC2100011WI
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRb3tRRz/wb-a.jpg" group-title="Películas | Series",WB TV | At The Movies (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRb3tRRz/wb-a.jpg" group-title="Películas | Series",WB TV | At The Movies [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/wBHr8txB/wb-c.jpg" group-title="Películas | Series",WB TV | Chasing Criminals (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wBHr8txB/wb-c.jpg" group-title="Películas | Series",WB TV | Chasing Criminals [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/2bbace1f-ef14-4f1d-84f3-4fa07e4cf498/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/N0YnqyGK/wb-cl.jpg" group-title="Películas | Series",WB TV | Classic Cinema (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/N0YnqyGK/wb-cl.jpg" group-title="Películas | Series",WB TV | Classic Cinema [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/c9a11be6-98bc-4a1b-a8f0-6236bffa7286/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpcHXdyr/wb-cr.jpg" group-title="Películas | Series",WB TV | Crime Scenes (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpcHXdyr/wb-cr.jpg" group-title="Películas | Series",WB TV | Crime Scenes [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/f825d887-cd89-4520-9960-699bb3ef076d/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pqh7sLfZ/wb-fa.jpg" group-title="Películas | Series",WB TV | Family Unscripted (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pqh7sLfZ/wb-fa.jpg" group-title="Películas | Series",WB TV | Family Unscripted [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/f451ef60-2bf2-4f54-8833-5e3495b7ea16/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Bvsz98Z2/wb-g.jpg" group-title="Películas | Series",WB TV | Generation Drama (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Bvsz98Z2/wb-g.jpg" group-title="Películas | Series",WB TV | Generation Drama [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/a8250c51-f628-4936-97cb-67a931d2d7d8/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0vfP7Q8/wb-gh.jpg" group-title="Películas | Series",WB TV | Ghosts Are Real (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d0vfP7Q8/wb-gh.jpg" group-title="Películas | Series",WB TV | Ghosts Are Real [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/0893a942-6252-4604-9e43-147c920a3250/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGxL2cZ7/wb-h.jpg" group-title="Películas | Series",WB TV | How To (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGxL2cZ7/wb-h.jpg" group-title="Películas | Series",WB TV | How To [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/8ca40844-aba2-49f8-a58c-37e5597b170e/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/0Nx4R65d/wb-i.jpg" group-title="Películas | Series",WB TV | In The Garage (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0Nx4R65d/wb-i.jpg" group-title="Películas | Series",WB TV | In The Garage [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/2fe3d2d3-5dca-4da5-999f-4fcc54f4a34b/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/xdYZDkjP/wb-li.jpg" group-title="Películas | Series",WB TV | Living With Evil (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/xdYZDkjP/wb-li.jpg" group-title="Películas | Series",WB TV | Living With Evil [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/963f4a88-fe30-44f7-ae20-09a08eeb7cf7/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/vmzNQQD6/wb-lov.jpg" group-title="Películas | Series",WB TV | Love and Marriage (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vmzNQQD6/wb-lov.jpg" group-title="Películas | Series",WB TV | Love and Marriage [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/550da437-5c67-44a3-a95e-a897fc7d6612/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cJmbss6n/wb-m.jpg" group-title="Películas | Series",WB TV | Mysterious Worlds (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cJmbss6n/wb-m.jpg" group-title="Películas | Series",WB TV | Mysterious Worlds [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/8fa6f1c5-c602-426c-999d-8651180ca7ff/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Jhq211tX/wb-n.jpg" group-title="Películas | Series",WB TV | Nikita (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Jhq211tX/wb-n.jpg" group-title="Películas | Series",WB TV | Nikita [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/69aad4c1-9bb9-49db-9b2a-f8b26a7c3582/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pq4RttNY/wb-p.jpg" group-title="Películas | Series",WB TV | Paws and Claws (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Pq4RttNY/wb-p.jpg" group-title="Películas | Series",WB TV | Paws and Claws [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/29c0f72f-e546-4599-a7d5-ad1c2928d531/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdZ622yK/wb-s.jpg" group-title="Películas | Series",WB TV | Sweet Escapes (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdZ622yK/wb-s.jpg" group-title="Películas | Series",WB TV | Sweet Escapes [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/7b765297-03ed-4d4a-90d7-3879e776c938/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cJmbss6R/wb-t.jpg" group-title="Películas | Series",WB TV | The FBI (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cJmbss6R/wb-t.jpg" group-title="Películas | Series",WB TV | The FBI [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/0e9b3dc6-8b19-4854-b0d1-df85b9ffa282/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/R0RDMMqQ/wb-u.jpg" group-title="Películas | Series",WB TV | Unique Lives (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/R0RDMMqQ/wb-u.jpg" group-title="Películas | Series",WB TV | Unique Lives [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/5602f3d6-c62c-4109-8de7-b7d2434ab63b/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HL2hppjt/wb-we.jpg" group-title="Películas | Series",WB TV | Welcome Home (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/HL2hppjt/wb-we.jpg" group-title="Películas | Series",WB TV | Welcome Home [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/edb986fe-9600-4f83-8b6d-8593986f2f3a/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/K82Pn9v0/west2.jpg" group-title="Películas | Series",West (PE)
@@ -5884,10 +5861,7 @@ https://jmp2.uk/stvp-US3300010F5
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5thDvHNn/andro.jpg" group-title="Mas Series 🧟",Andromeda | Plex (ES)
 https://jmp2.uk/plex-643054b1fc3be59477853717-656236cc5dbccec83a87b647.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/DfsSV7CT/ang.jpg" group-title="Mas Series 🧟",Angelique | Vix (ES)
-https://jmp2.uk/stvp-US2200004HD
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xJ6G6HG/an.jpg" group-title="Mas Series 🧟",Anger Management Channel | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xJ6G6HG/an.jpg" group-title="Mas Series 🧟",Anger Management Channel | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/d02b962b-a87d-4205-9e8e-9993ce4133fc/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T1Y3FxKG/ani.jpg" group-title="Mas Series 🧟",Animanics (LATAM)
@@ -5897,10 +5871,6 @@ https://jmp2.uk/stvp-GBBB1600006RS
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W4QCfGDV/ar.jpg" group-title="Mas Series 🧟",Archivos Forenses (ES)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=com.rakuten.tv&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_content_language=es&ads._fw_content_rating=tv-14&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=ArchivosForenses&ads.csid=zeus_es_archivosforenses_ssai&ads.gam_correlator=&ads.os_language=&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=es&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=3901&ads.rakuten_streaming_id=60942396-53a2-43f0-9d5c-cfa06b4998d6&ads.rakuten_user_type=visitor&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.xumo_channelId=88883012&ads.xumo_contentId=2648&ads.xumo_contentName=FilmRiseTrueCrimeMexico&ads.xumo_ifa=&ads.xumo_ifaType=ppid&ads.xumo_providerId=2648&ads.xumo_providerName=FilmRiseTrueCrimeMexico&ads.xumo_streamId=88883012
-
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/yxXxLW9D/aqui.jpg" group-title="Mas Series 🧟",Aquí y Ahora | Vix (LATAM)
-https://jmp2.uk/stvp-USBD1700015J1
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CMBCQtwS/ax.jpg" group-title="Mas Series 🧟",Ax Men | by History (US)
 https://jmp2.uk/stvp-CA900009VP
@@ -6005,9 +5975,6 @@ https://jmp2.uk/stvp-USBC390002256
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZY3rDPDD/comed.jpg" group-title="Mas Series 🧟",Comedia Made in Spain | Samsung TV Plus (ES)
 https://jmp2.uk/stvp-ESAJ3800005C5
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d3fx8gfR/co.jpg" group-title="Mas Series 🧟",Como dice el dicho | Vix (US)
-https://jmp2.uk/stvp-USBD2700004ME
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qt8SnhCS/cops.jpg" group-title="Mas Series 🧟",Cops | LG (PE)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d1KsK2xK/cop.jpg" group-title="Mas Series 🧟",Cops | Plex (US)
 
@@ -6033,7 +6000,7 @@ https://jmp2.uk/stvp-USBC3900021HS
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4yJkdyt5/dead.jpg" group-title="Mas Series 🧟",Deadliest Catch | Warner Bros TV (US)
 https://i.mjh.nz/.r/sky-fast2.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6wv3ndx/dealornodeal.jpg" group-title="Mas Series 🧟",Deal or No Deal | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6wv3ndx/dealornodeal.jpg" group-title="Mas Series 🧟",Deal or No Deal | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/7d2f308c-8fdb-4dc5-8736-3c293bdf5a65/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d32wL3nb/hi.jpg" group-title="Mas Series 🧟",Death Note y Elfen Lied | Híbrido (LATAM)
@@ -6057,7 +6024,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-209644/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wvDkPY0C/doct.jpg" group-title="Mas Series 🧟",Doctor House (LATAM)
 https://183.giatvcdn.com/giatvplayout7/giatv-211979/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/SRVk9tCS/doc.jpg" group-title="Mas Series 🧟",Doctor Who | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SRVk9tCS/doc.jpg" group-title="Mas Series 🧟",Doctor Who | Tubi [Abre con VLC] (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SRVk9tCS/doc.jpg" group-title="Mas Series 🧟",Doctor Who | BBC (ES)
 https://daiconnect.com/live/hls/tvup/tvfy-doctorwho/.m3u8
@@ -6172,7 +6139,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211418/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qx0MJ6RB/fam.jpg" group-title="Mas Series 🧟",Family Affair Channel | Xumo (US)
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99951146
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/nz77tsmf/fami.jpg" group-title="Mas Series 🧟",Family Feud | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nz77tsmf/fami.jpg" group-title="Mas Series 🧟",Family Feud | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/a6ee322b-f3d8-4adf-b203-240c2001a6fe/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VLPc1Z0X/familyties.jpg" group-title="Mas Series 🧟",Family Ties | Pluto TV (US)
@@ -6181,7 +6148,7 @@ https://jmp2.uk/stvp-USBB3500003D6
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zJT3qD5/far.jpg" group-title="Mas Series 🧟",Farscape | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-635195e9ccee3e1547a8831a.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGcYNYXh/fearf.jpg" group-title="Mas Series 🧟",Fear Factor | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGcYNYXh/fearf.jpg" group-title="Mas Series 🧟",Fear Factor | Tubi [Abre con VLC] (US)
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Mpbvqz0W/for.jpg" group-title="Mas Series 🧟",Forensic Files | FilmRise (CA)
@@ -6218,8 +6185,8 @@ https://jmp2.uk/stvp-ES500002NY
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Znp9hpdq/her.jpg" group-title="Mas Series 🧟",Hercules (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/550.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZLqtGN2/hers.jpg" group-title="Mas Series 🧟",Hersphere | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/804f9e76-e98c-41fa-8d75-5986879e2168/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZLqtGN2/hers.jpg" group-title="Mas Series 🧟",Hersphere | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/33df563a-88ee-46d9-9cc1-3459f2e90710/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/N08QNtVF/high.jpg" group-title="Mas Series 🧟",Highway Thru Hell | Powered by Banijay (UK)
 https://jmp2.uk/stvp-GB500001HY
@@ -6289,9 +6256,6 @@ https://jmp2.uk/stvp-ES1600002QL
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QxnLrwjB/lap.jpg" group-title="Mas Series 🧟",La Pantera Rosa (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/597.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Cxf0NH1r/las3.jpg" group-title="Mas Series 🧟",Las 3 Marías | Vix (LATAM)
-https://jmp2.uk/stvp-USBD17000172A
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/D0mVpBzB/gummi.jpg" group-title="Mas Series 🧟",Las Aventuras de los Osos Gummi (LATAM)
 
@@ -6445,8 +6409,8 @@ https://jmp2.uk/stvp-GB200005LI
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J4k1gLkW/naru.jpg" group-title="Mas Series 🧟",Naruto (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/702.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3fPcDTf/na.jpg" group-title="Mas Series 🧟",Nash Bridges | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/07f838db-e5bc-47c9-b2b8-6d7037b06b9b/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3fPcDTf/na.jpg" group-title="Mas Series 🧟",Nash Bridges | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/597417af-5589-4e08-a432-2ac5034e0a71/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mg1QQ5t4/nbc.jpg" group-title="Mas Series 🧟",NBC | Comedy Vault (US)
 https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
@@ -6482,8 +6446,6 @@ https://jmp2.uk/stvp-US300003S3
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Wzw94KFx/pep.jpg" group-title="Mas Series 🧟",Pepa Pig (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/760.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXJG58B2/peque.jpg" group-title="Mas Series 🧟",Pequeños Gigantes | Vix (LATAM)
-https://jmp2.uk/stvp-USBD2700003F3
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gJQtcQRw/petc2.jpg" group-title="Mas Series 🧟",Pet Club TV (UK)
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
@@ -6511,7 +6473,7 @@ https://jmp2.uk/stvp-GBBD1300001WA
 https://epg.provider.plex.tv/library/parts/643054b1fc3be59477853717-68645c1f1a2f321847ec0391/?X-Plex-Token=nFTEVExzUdMp4j615VYx
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/KjVxFrqK/poco.jpg" group-title="Mas Series 🧟",Pocoyó (LATAM)
-https://jmp2.uk/stvp-ESBC3900004ED
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/P5tyLQj7/poi.jpg" group-title="Mas Series 🧟",Pointless UK | Powered by Banijay (UK)
 https://jmp2.uk/stvp-GBBD2500002QC
 
@@ -6586,8 +6548,8 @@ https://jmp2.uk/stvp-USBC1000004G8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BbCn10cp/sha.jpg" group-title="Mas Series 🧟",Shaun The Sheep | Samsung TV Plus (US)
 https://jmp2.uk/stvp-US2200006FS
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/S6wm5z0/sile.jpg" group-title="Mas Series 🧟",Silent Witness and New Tricks | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/d37465d7-dfbc-45cd-98a2-8d47968b5fb5/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/S6wm5z0/sile.jpg" group-title="Mas Series 🧟",Silent Witness and New Tricks | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/0dbee090-5f28-4184-8d79-95fe8756904b/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FztBk5hL/sma.jpg" group-title="Mas Series 🧟",Smallville (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/812.m3u8
@@ -6628,8 +6590,8 @@ https://jmp2.uk/stvp-IT480000143
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zDPqGpbS/theb.jpg" group-title="Mas Series 🧟",The Big Bam Theory (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/899.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gS4rJGg/thebi.jpg" group-title="Mas Series 🧟",The Biggest Loser | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/5e65c946-0563-42f1-ae32-0d260c85fc63/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gS4rJGg/thebi.jpg" group-title="Mas Series 🧟",The Biggest Loser | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/81fb64f1-6881-4ac0-b6d3-f663b4298b94/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PJ8jpgNK/Thecarol.jpg" group-title="Mas Series 🧟",The Carol Burnett Show (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-60d4edd6b2fdec002c141125.m3u8
@@ -6640,8 +6602,8 @@ https://jmp2.uk/stvp-USBB3500001O6
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rpMJrC2b/thec.jpg" group-title="Mas Series 🧟",The Chat Show Channel (UK)
 https://jmp2.uk/stvp-GBBD1900003JT
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/LPr8VmB/thec.jpg" group-title="Mas Series 🧟",The Cooners | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/e08080ff-3d87-4d9e-a156-91554fd2e39b/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LPr8VmB/thec.jpg" group-title="Mas Series 🧟",The Cooners | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/2e2e56f4-7352-4d4f-80b5-f8a9c0c494ef/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/cHQ3sqCn/cur.jpg" group-title="Mas Series 🧟",The Curse of Oak Island | by History (US)
 https://jmp2.uk/stvp-US300002BE
@@ -6649,13 +6611,13 @@ https://jmp2.uk/stvp-US300002BE
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Pxb2tj7J/thef.jpg" group-title="Mas Series 🧟",The First 48 | by A&E (US)
 https://jmp2.uk/stvp-US3300011V9
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/StbJ9fV/theja.jpg" group-title="Mas Series 🧟",The Jack Hanna Channel | Tubi (US)
-https://aegis-cloudfront-1.tubi.video/cb66e7f1-039e-4e9d-82d9-0e2032e6803e/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/StbJ9fV/theja.jpg" group-title="Mas Series 🧟",The Jack Hanna Channel | Tubi [Abre con VLC] (US)
+https://live-manifest.production-public.tubi.io/live/db531789-62a9-4855-9aed-02bd32dd58bc/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mkj2SVqC/thel.jpg" group-title="Mas Series 🧟",The Lone Ranger (US)
 https://xumo-xumoent-ch829-wojlf.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ByKw2qv/them.jpg" group-title="Mas Series 🧟",The Masked Singer | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ByKw2qv/them.jpg" group-title="Mas Series 🧟",The Masked Singer | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/0e38deb7-55a8-4ae3-a6a7-295b4fd8d0fc/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NMLZYhCN/the.jpg" group-title="Mas Series 🧟",The New Detectives (US)
@@ -6666,7 +6628,7 @@ https://jmp2.uk/stvp-ESAJ4500016BH
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RFpMgYBC/pet.jpg" group-title="Mas Series 🧟",The Pet Collective | 2 (ES)
 https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bgq8mNg/ther.jpg" group-title="Mas Series 🧟",The Rifleman | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bgq8mNg/ther.jpg" group-title="Mas Series 🧟",The Rifleman | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/a4fbd2ea-9b37-4cad-86fb-221be1efbc9f/playlist.m3u8
 
 #EXTINF:-1 channel-id="pluto-5e82bb378601b80007b4bd78" tvg-id="5e82bb378601b80007b4bd78" tvg-logo="https://i.postimg.cc/nL05LTYT/thewalkingdead.jpg" group-title="Mas Series 🧟" ,The Walking Dead | LG (US)
@@ -6691,7 +6653,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DyDL1s9g/tr.jpg" group-title="Mas Series 🧟",Troll Hunters (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/945.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Bt0yrx3/tvon.jpg" group-title="Mas Series 🧟",TV One | Crime & Justice | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Bt0yrx3/tvon.jpg" group-title="Mas Series 🧟",TV One | Crime & Justice | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/e584c8c3-a4c4-4281-afd7-999492abcc23/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Vsh4L4pJ/uni-a.jpg" group-title="Mas Series 🧟",Universal | Action (US)
@@ -6710,7 +6672,7 @@ https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
 https://daiconnect.com/live/hls/tvup/rk-vivircongatos/.m3u8?ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakuten.tv&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_classification=0&ads_device_lmt=1&ads_device_make=&ads_device_model=&ads_device_type=web&ads_device_year=&ads_did=&ads_env=prod&ads_gam_correlator=&ads_gdpr_consent=&ads_market=es&ads_opt_out_flag=1&ads_os_language=&ads_player_height=&ads_player_width=&ads_pod_type=playerpage_midroll&ads_rtv_content_id=5596&ads_rtv_content_language=spa&ads_streaming_id=be009573-3235-4a09-a894-d3c1fa46855e&ads_tcs_channel_id=922&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HsgjP8x1/vip.jpg" group-title="Mas Series 🧟",Vivir con Perros (ES)
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/b7XXzk8/wa.jpg" group-title="Mas Series 🧟",Wanted | Dead or Alive | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/b7XXzk8/wa.jpg" group-title="Mas Series 🧟",Wanted | Dead or Alive | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/f4c47d84-a50e-4053-8fd5-827f2e62a401/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/GtWvFpBS/wed.jpg" group-title="Mas Series 🧟",Wedo TV | Amor | Rakuten (ES)
@@ -6729,7 +6691,7 @@ https://jmp2.uk/stvp-USBB4400018LR
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zvBqTPkf/wi.jpg" group-title="Mas Series 🧟",WITZ | Comedy TV (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-6490d0a03b3ce9e1aaad95c0.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Fzy27F9Z/evil.jpg" group-title="Mas Series 🧟",World's Most Evil Killers | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Fzy27F9Z/evil.jpg" group-title="Mas Series 🧟",World's Most Evil Killers | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/8a3bfd19-8982-4a0a-b76c-14d02ea82fad/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tR1bkv8f/ww.jpg" group-title="Mas Series 🧟", WWE | Superstar Central | by A&E (US)
@@ -6900,6 +6862,9 @@ https://archive.org/download/dra-cula.-esp.-mp-4./DR%C3%81CULA.%20ESP.%20MP4..ia
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PxDqPpfq/arj.jpg" group-title="Mas Películas 🎃",El Aro | Versión Japonés | 1998 | Castellano
 https://archive.org/serve/ringu-el_circulo-esp/Ringu%20-By%20ProdigyO-.mp4
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5tX0CmXW/ela3.jpg" group-title="Mas Películas 🎃",El Aro | 3 | 2019 | Latino
+http://archive.org/download/LaNiebla2007694185146148415/R1ngs.BR-Screener.XviD.%5BDTL%5D6549848648.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C5LPYn1t/ela.jpg" group-title="Mas Películas 🎃",El Atrapasueños | 2020 | Latino
 https://archive.org/download/2_20200502_20200502_2301/1.3/1.mkv
@@ -7301,6 +7266,9 @@ https://archive.org/serve/los-tres-chiflados_202202/Los%20Tres%20Chiflados.mp4
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VL9NFj8F/luca.jpg" group-title="Mas Películas 🎃",Luca | 2021 | Latino
 https://archive.org/download/carros_20210625_1634/L8c4.mp4
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bNS3374s/mad.jpg" group-title="Mas Películas 🎃",Madre Oscura | 2019 | Latino
+https://archive.org/download/cobijas/M4dr3%2005cu54.mkv
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6Q50r319/mam.jpg" group-title="Mas Películas 🎃",Mamá | 2013 | Latino
 
 
@@ -7339,6 +7307,9 @@ https://archive.org/download/48484/Gru%203.%20Mi%20villano%20favorito%20%E2%80%9
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Hn94yzPt/mon.jpg" group-title="Mas Películas 🎃",Monster House | 2006 | Latino
 https://archive.org/download/rocoto/rocoto/rocoto.mkv
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/c1XVpGDt/mun.jpg" group-title="Mas Películas 🎃",Muñecos | 1987 | Subtitulado
+https://dl.dropbox.com/s/e8yyezpamw26f15/Mu%C3%B1ecos.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Wz01LvMg/mu.jpg" group-title="Mas Películas 🎃",Muppets en La Mansión Embrujada | 2021 | Latino
 https://archive.org/download/carros_20211008/Mpp3ts.H4unt3d.M4ns10n.mkv
@@ -7653,7 +7624,7 @@ https://archive.org/download/volveralfuturo/Volver%20al%20Futuro%20III.mp4
 https://ia601606.us.archive.org/17/items/w-4llac-3y-gr-0m-1t-la-mald-1ci-n-d-l-4s-verdur-4s-hd-720p-1142500/W4llac3y_Gr0m1t__La_mald1ci_n_d_l4s_verdur4s_HD__720p___1142500.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PJ1tKP1v/y.jpg" group-title="Mas Películas 🎃",Yo Soy Simón | 2018 | Latino
-https://ia601200.us.archive.org/29/items/h-4rr-1y-p-0tt-3r-p-4rt-3-1-1080p-dual-4.69-gb/A4m0%20S1m0n%27%24%20%282018%29%20HD%20956%2C82%20MB.mp4
+https://ia601607.us.archive.org/12/items/ysoy-sim-n-hd-720p-981168/Ysoy_Sim_n_HD__720p___981168.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MZRsk1Tg/za.jpg" group-title="Mas Películas 🎃",Zathura | Una Aventura Espacial | 2005 | Ingles
 https://archive.org/download/zathura-a-space-adventure-.-2005.720p.bluray.x-264.aac-etrg/Zathura%20A%20Space%20Adventure%20.2005.720p.bluray.x264.aac-etrg.mp4
@@ -14153,11 +14124,11 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1326KJ0p/ion.jpg" group-title="Estados Unidos",ION (US)
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1326KJ0p/ion.jpg" group-title="Estados Unidos",ION | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1326KJ0p/ion.jpg" group-title="Estados Unidos",ION | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/cadd5511-0fda-4045-94b6-4dd982fa63e7/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tH64px3/ionm.jpg" group-title="Estados Unidos",ION | Mystery | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tH64px3/ionm.jpg" group-title="Estados Unidos",ION | Mystery | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/f1a3d6ca-6a7e-453b-8e89-dc06a46c870c/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/7hn7Ptzk/ionplus.jpg" group-title="Estados Unidos",ION | Plus | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7hn7Ptzk/ionplus.jpg" group-title="Estados Unidos",ION | Plus | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/2fd87230-572e-47ef-8bae-c282f99b174c/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zfM54NBk/jtv.jpg" group-title="Estados Unidos",Jewelry TV (US)
@@ -14223,6 +14194,9 @@ http://198.58.104.90:8989/natgeo/index.m3u8
 http://198.58.104.90:8989/natgeowild/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PqScDzw1/nbc-us.jpg" group-title="Estados Unidos",NBC (US)
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8?ads.xumo_channelId=88889709a&ads.xumo_ifaType=&ads.xumo_providerId=3816&ads.xumo_providerName=NBCNNY
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqScDzw1/nbc-us.jpg" group-title="Estados Unidos",NBC | Opción 2 (US)
+https://d368vp0qqzvkid.cloudfront.net/11603/88889709/hls/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/c40vSK5N/outdoor.jpg" group-title="Estados Unidos",Outdoor Channel (US)
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
@@ -14309,17 +14283,17 @@ https://bec-trailersfromhell-1-us.plex.wurl.tv/4300.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MHs7qK4X/usa.jpg" group-title="Estados Unidos",USA Network (US)
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/nLSZrcr/tmj.jpg" group-title="Estados Unidos",Very Local | TMJ4  | News | Milwaukee | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nLSZrcr/tmj.jpg" group-title="Estados Unidos",Very Local | TMJ4  | News | Milwaukee | Tubi [Abre con VLC] (US)
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/VmkNHz7/wbaltv.jpg" group-title="Estados Unidos",Very Local | WBAL | Baltimore | 11 | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VmkNHz7/wbaltv.jpg" group-title="Estados Unidos",Very Local | WBAL | Baltimore | 11 | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/86ece219-b5d8-478c-861a-76f58b9824da/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3Rs2VXb3/wcb.jpg" group-title="Estados Unidos",Very Local | WCVB | Boston | 5 | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3Rs2VXb3/wcb.jpg" group-title="Estados Unidos",Very Local | WCVB | Boston | 5 | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/d133d4a2-5013-4630-addf-b67c393d35ba/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/3SF3h7W/wgal.jpg" group-title="Estados Unidos",Very Local | WGAL | Lancaster | 8 | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3SF3h7W/wgal.jpg" group-title="Estados Unidos",Very Local | WGAL | Lancaster | 8 | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/983a4bbf-3ed1-49ff-a577-cf2039c72f4c/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zdg5bC3/wm.jpg" group-title="Estados Unidos",Very Local | WMAR | Baltimore | 2 | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Zdg5bC3/wm.jpg" group-title="Estados Unidos",Very Local | WMAR | Baltimore | 2 | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/e6d38135-8231-40dc-8941-35df2190dfc4/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tZHJXJd/wmu.jpg" group-title="Estados Unidos",Very Local | WMUR | New Hampshire | 9 | Tubi (US)
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tZHJXJd/wmu.jpg" group-title="Estados Unidos",Very Local | WMUR | New Hampshire | 9 | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/8852afd3-e359-4e34-a7b0-528fa09d057a/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MGXcgXk3/VH1u.jpg" group-title="Estados Unidos",VH1 (US)
@@ -15499,6 +15473,8 @@ https://cablered.iptvperu.tv:1936/cablered/gamarra_channel/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/gamarracahannel/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rwmSn6cd/gama.jpg" group-title="Perú",Gamarra Channel | Opción 3 (PE)
 https://live-evg7.tv360.bitel.com.pe/bitel/gamarratvSRT-TRA/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwmSn6cd/gama.jpg" group-title="Perú",Gamarra Channel | Opción 4 (PE)
+https://video2.lhdserver.es/gamarrachannel/live.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1CGwBvG/genios.jpg" group-title="Perú",Genios TV (PE)
 https://sc3.wasidata.com/Genios2_1902/video.m3u8
@@ -15539,6 +15515,9 @@ https://live-evg5.tv360.bitel.com.pe/bitel/inkavision/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/508Bfb4f/ipe2.jpg" group-title="Perú",IPE TV (PE)
 http://190.93.224.42/IPE/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/TYZSbyVk/iqu.jpg" group-title="Perú",Iquitos | Al Rojo Vivo (PE)
+https://transmision.iquitosalrojovivo.pe/live/iqarv.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fbGFzTdQ/iqt.jpg" group-title="Perú",Iqt TV (PE)
 https://183.giatvcdn.com/giatv/giatv-iqttvlive/iqttvlive/playlist.m3u8
@@ -15681,6 +15660,8 @@ https://7.innovatestream.pe:19360/megatvjaen/megatvjaen.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wvtTVwJV/megavi.jpg" group-title="Perú",Megavisión | Canal 45 (PE)
 https://live-evg10.tv360.bitel.com.pe/bitel/megavision/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wvtTVwJV/megavi.jpg" group-title="Perú",Megavisión | Canal 45 | Opción 2 (PE)
+https://fsplaystreams.ddns.net/canales/2_.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/htvtpDBf/mhp.jpg" group-title="Perú",MH Radio | Ica [NO 24/7] (PE)
 https://micanal.ovh/livestreams/158.XK67UBTGPTEB.m3u8
@@ -15967,10 +15948,13 @@ https://7.innovatestream.pe:19360/sabormixtv/sabormixtv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzTS4XTs/sanjua.jpg" group-title="Perú",Sanjuanera TV (PE)
 https://live.obslivestream.com:443/sanjuanera/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/D0Fm4G5r/selva.jpg" group-title="Perú",Selva TV [GeoBloqueo] (PE)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/D0Fm4G5r/selva.jpg" group-title="Perú",Selva TV (PE)
 https://videoserver.tmcreativos.com:19360/selvatv/selvatv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/D0Fm4G5r/selva.jpg" group-title="Perú",Selva TV | Opción 2 (PE)
 https://live-evg7.tv360.bitel.com.pe/bitel/selvatv/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Qt24Tw5s/selv.jpg" group-title="Perú",Selva TV (PE)
+https://vs20.live.opencaster.com/cumbianet2_31cd7a6d/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MH4kkbzZ/senalp.jpg" group-title="Perú",Señal Perú (PE)
 https://livestream.perucast.com/hls/stream.m3u8
@@ -15985,6 +15969,11 @@ https://183.giatvcdn.com/ssh101/ssh101/sistema1tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1t4jrVZF/sistemas.jpg" group-title="Perú",Sistemas | Cusco (PE)
 https://stmv2.srvif.com/sistemascusco/sistemascusco/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Perú",Sol TV | Trujillo (PE)
+https://5790d294af2dc.streamlock.net:443/streamtv/streamtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Perú",Sol TV | Trujillo | Opción 2 (PE)
+https://live-evg7.tv360.bitel.com.pe/bitel/soltvSRT-TRA/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sxZ8JQ3c/stu.jpg" group-title="Perú",Studio (PE)
 https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/chunks.m3u8
@@ -16205,6 +16194,9 @@ https://live-evg16.tv360.bitel.com.pe/bitel/virupartytvSRT/playlist.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2jhBN5bZ/visionsur2.jpg" group-title="Perú",Visión Sur | Arequipa | Opción 2 (PE)
 https://ott1.hdlatam.tv/live_abr/webtvVisionSur/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4x21cjk0/visi.jpg" group-title="Perú",Visión TV (PE)
+https://fsplaystreams.ddns.net/canales/1082_.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L8Svf7fS/visu.jpg" group-title="Perú",Visu (PE)
 https://live-evg13.tv360.bitel.com.pe/bitel/visutv/playlist.m3u8
