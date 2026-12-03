@@ -4955,10 +4955,13 @@ https://jmp2.uk/stvp-ESBC2700011AZ
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Rqrpggxf/vix-cine.jpg" group-title="Películas | Series",Vix | Cine Retro (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jjndGjpb/vix-ga.jpg" group-title="Películas | Series",Vix | Galanes (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJdP3Jry/vix-gran.jpg" group-title="Películas | Series",Vix | Grandes Parejas (MX)
+https://linear-318.frequency.stream/mt/vizio/318/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YCYR2jHc/vix-ja2.jpg" group-title="Películas | Series",Vix | Jaja (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wj83kgCb/vix-novelas.jpg" group-title="Películas | Series",Vix | Novelas de Romance (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13v462Q8/vix-re.jpg" group-title="Películas | Series",Vix | Rebelde (MX)
+https://linear-335.frequency.stream/mt/vizio/335/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw4G6xpB/vix-vi.jpg" group-title="Películas | Series",Vix | Villanos de Pareja (MX)
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FRb3tRRz/wb-a.jpg" group-title="Películas | Series",WB TV | At The Movies [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8
@@ -5868,6 +5871,10 @@ https://live-manifest.production-public.tubi.io/live/d02b962b-a87d-4205-9e8e-999
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T1Y3FxKG/ani.jpg" group-title="Mas Series 🧟",Animanics (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/43.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yxXxLW9D/aqui.jpg" group-title="Mas Series 🧟",Aquí y Ahora | Vix (LATAM)
+https://linear-306.frequency.stream/mt/vizio/306/hls/master/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BvR2Cxr4/are.jpg" group-title="Mas Series 🧟",Are We There Yet? (UK)
 https://jmp2.uk/stvp-GBBB1600006RS
 
@@ -6258,6 +6265,9 @@ http://m3u.tvcluboficial.com/free/ReachBot/Kip/590.m3u8
 https://jmp2.uk/stvp-ES1600002QL
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DZrq4fP1/atom.jpg" group-title="Mas Series 🧟",La Hormiga Atómica (LATAM)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Cxf0NH1r/las3.jpg" group-title="Mas Series 🧟",Las 3 Marías | Vix | Vizio (LATAM)
+https://linear-328.frequency.stream/mt/vizio/328/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QxnLrwjB/lap.jpg" group-title="Mas Series 🧟",La Pantera Rosa (LATAM)
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/597.m3u8
