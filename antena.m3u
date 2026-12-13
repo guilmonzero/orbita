@@ -2,7 +2,7 @@
 #EXTINF:-1 GUILMONZERO LISTA TV PLUS - GRATIS - Mi contacto: guilmoncr@yahoo.com - Youtube/Instagram/Twitter/TikTok: @Guilmonzero
 #EXTINF:-1 Para disfrutar de los canales y abrir correctamente, añade esta dirección a la aplicación IPTV PRO una vez instalada, disponible GRATIS en Google Play o bien descargala sin anuncios y completa acá: https//bit.ly/orbitaxpp  Compactible para todos tus dispositivos con Android y Google TV, TVBox, ect... 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kBn99zh/orbi2025.jpg" tvg-chno="01" group-title="Animados | Variado",Órbita by GUILMONZERO | Sigue Actualizando 06.12.26
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kBn99zh/orbi2025.jpg" tvg-chno="01" group-title="Animados | Variado",Órbita by GUILMONZERO | Sigue Actualizando 13.12.26
 https://ia600809.us.archive.org/18/items/orbita-guilmonzero-iptv-gratis-sigue-actualizando_202604/%5B%C3%92rbita%20%40guilmonzero%5D%20IPTV%20Gratis%20-%20Sigue%20Actualizando.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZK4Lv6F0/crimen.jpg" group-title="Animados | Variado",Crímenes Reales | Rakuten TV (ES)
@@ -1918,6 +1918,13 @@ https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wM3wL3z2/BEK.jpg" group-title="Deportes | Aventura",BEK | Sports (US)
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tRnJYSZ5/bic.jpg" group-title="Deportes | Aventura",Bicolor Premium + (PE)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tRnJYSZ5/bic.jpg" group-title="Deportes | Aventura",Bicolor Premium + | 2 (PE)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tRnJYSZ5/bic.jpg" group-title="Deportes | Aventura",Bicolor Premium + | 3 (PE)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Xv0TrCnS/bigc.jpg" group-title="Deportes | Aventura",Big City TV (US)
 https://bigcitytv.playout.vju.tv/bigcitytv/main.m3u8
@@ -5846,9 +5853,9 @@ https://jmp2.uk/stvp-ES500005BP
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DZFtvhjd/alfe.jpg" group-title="Mas Series 🧟",Alfred Hitchcock Presents (US)
 https://xumo-xumoent-ch825-ku23q.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pV6ZdG84/24-7-ALF.jpg" group-title="Mas Series 🧟",ALF (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wM51zwFy/alf-2.jpg" group-title="Mas Series 🧟",ALF (LATAM)
 
-#EXTINF:-1 tvg-id="US4100023FK" tvg-logo="https://i.postimg.cc/wM51zwFy/alf-2.jpg" group-title="Mas Series 🧟",ALF | Samsung TV Plus (US)
+#EXTINF:-1 tvg-id="US4100023FK" tvg-logo="https://i.postimg.cc/pV6ZdG84/24-7-ALF.jpg" group-title="Mas Series 🧟",ALF | Samsung TV Plus (US)
 https://jmp2.uk/stvp-US4100023FK
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T3hm5KfP/alf4.jpg" group-title="Mas Series 🧟",ALF | Opción (US)
@@ -6680,7 +6687,7 @@ https://jmp2.uk/stvp-USBD1200004NS
 https://jmp2.uk/stvp-ES1600004JV
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PrpHcfg8/tomjerry.jpg" group-title="Mas Series 🧟",Tom y Jerry (LATAM)
-
+https://hls.chiletvapp.com/tomyjerry/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PrpHcfg8/tomjerry.jpg" group-title="Mas Series 🧟",Tom y Jerry | 2 (LATAM)
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 
@@ -12760,8 +12767,8 @@ https://vdo.miserver.pro:3102/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rmFJxMRf/Chilecitotv.jpg" group-title="Chile",Chilecito TV (CL)
 https://vivo.solumedia.com:19360/grupoemail/grupoemail.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/TwkNVVH/chilevision.jpg" group-title="Chile" ,Chilevision | Contigo
-
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TwkNVVH/chilevision.jpg" group-title="Chile" ,CHV | Chilevision Contigo
+http://45.5.57.58:8000/play/a08n/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/k4K2FTRM/classicc.jpg" group-title="Chile",Classic Channel TV (CL)
 https://paneltv.online:1936/8046/8046/playlist.m3u8
@@ -16060,14 +16067,6 @@ https://183.giatvcdn.com/ssh101/ssh101/sistema1tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1t4jrVZF/sistemas.jpg" group-title="Perú",Sistemas | Cusco (PE)
 https://stmv2.srvif.com/sistemascusco/sistemascusco/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Perú",Sol TV | Trujillo (PE)
-https://5790d294af2dc.streamlock.net:443/streamtv/streamtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Perú",Sol TV | Trujillo | Opción 2 (PE)
-https://live-evg7.tv360.bitel.com.pe/bitel/soltvSRT-TRA/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxZ8JQ3c/stu.jpg" group-title="Perú",Studio (PE)
-https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/chunks.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rpbMtD3H/solartelevision.jpg" group-title="Perú",Solar Televisión (PE)
 https://7.innovatestream.pe:19360/corporacionperiodistica/corporacionperiodistica.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rpbMtD3H/solartelevision.jpg" group-title="Perú",Solar Televisión | Opción 2 (PE)
@@ -16080,6 +16079,17 @@ https://stmv2.srvif.com/solartv/solartv/playlist.m3u8
 https://video03.logicahost.com.br/soltv/soltv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pLVrL6Jz/soltelevision.jpg" group-title="Perú",Sol Televisión | Trujillo | Opción 2 (PE)
 https://live-evg7.tv360.bitel.com.pe/bitel/soltvSRT-TRA/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Perú",Sol TV | Trujillo (PE)
+https://5790d294af2dc.streamlock.net:443/streamtv/streamtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VNHgbNmF/sol2.jpg" group-title="Perú",Sol TV | Trujillo | Opción 2 (PE)
+https://live-evg7.tv360.bitel.com.pe/bitel/soltvSRT-TRA/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1tZ6Jkq3/stone.jpg" group-title="Perú",Stone TV (PE)
+https://live.obslivestream.com/stoneradiotv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxZ8JQ3c/stu.jpg" group-title="Perú",Studio (PE)
+https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L5D0qVYS/sul.jpg" group-title="Perú",Sullana TV (PE)
 https://mundial.cpustream.com:8081/sullanatv/tracks-v1a1/mono.m3u8
@@ -16270,6 +16280,11 @@ https://live.obslivestream.com/viaaltomayomux/index.m3u8
 https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3JJxGj12/via.jpg" group-title="Perú",Via | Tarapoto | Opción 2 (PE)
 https://live-evg11.tv360.bitel.com.pe/bitel/viatvSRT/chunks.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxVLdZ7n/viap.jpg" group-title="Perú",Via+ (PE)
+https://videoserver.tmcreativos.com:2020/hls/viatvmas/viatvmas.m3u8
+
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y9YpMCXj/vic.jpg" group-title="Perú",Victoria Chachapoyas (PE)
 https://7.innovatestream.pe:19360/victoriachachapoyas/victoriachachapoyas.m3u8
