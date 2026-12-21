@@ -56,6 +56,12 @@ https://jmp2.uk/plu-678aa0b3680721c77c5035dd.m3u8
 #EXTINF:-1 tvg-id="612ce5214bb5790007ad3016" tvg-logo="https://i.postimg.cc/T2j6WwYR/pluto-p.jpg"  group-title="Animados | Variado",Pluto TV | Paranormal (ES)
 https://jmp2.uk/plu-612ce5214bb5790007ad3016.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7ZTdKmJn/scares.jpg" group-title="Animados | Variado",Scares | Shudder | Xumo (US)
+https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951349&ads.xumo_streamId=99951349&ads.channelId=99951349&ads.channelName=&ads.csid=xumo_web_AMCScaresbyShudder_ssai&ads._fw_coppa=0&ads._fw_content_genre=Movie,Movies,FF,Entertainment,GV,Drama,GD&ads.xumo_contentId=4104&ads.xumo_contentName=AMCScaresbyShudder&ads.xumo_providerId=4104&ads.xumo_providerName=AMCScaresbyShudder&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=:04613571-824c-4eec-9411-715385cba7ee&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceType=3-Connected_TV&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_ifa_type=
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCkFXSL8/mgm-h.jpg" group-title="Animados | Variado",MGM | Horror | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951571/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951571&ads.xumo_streamId=99951571&ads.channelId=99951571&ads.channelName=MGMPresentsHorror&ads.caid=MGMPresentsHorror&ads.csid=xumo_web_MGMPresentsHorror_ssai&ads.genre=FF,IAB1-5,SM,Horror,Thriller&ads._fw_content_genre=FF,IAB1-5,SM,Horror,Thriller&ads._fw_coppa=0&ads.xumo_contentId=4492&ads.xumo_contentName=MGMPresentsHorror&ads.xumo_providerId=4492&ads.xumo_providerName=MGMPresentsHorror&ads.asnw=&ads.xumo_channelName=MGMPresentsHorror&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=0bdeb29b-c31c-459d-b615-07dbc33f5c95&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/QNw1RzGL/bestri.jpg" group-title="Animados | Variado",Best Thriller | Stirr (LATAM)
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MKz8Yf1z/americanhorrors.jpg" group-title="Animados | Variado",American Horrors (US)
@@ -78,10 +84,16 @@ https://d3is52sgpnlx4c.cloudfront.net/10901/88885527/hls/master.m3u8?withResolut
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3rgSsDhP/wb-p.jpg" group-title="Animados | Variado",Paranormal | Warner Bros TV (US)
 https://i.mjh.nz/.r/sky-fast5.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k5CS28xz/haunt.jpg" group-title="Animados | Variado",Haunt TV | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951375/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951375&ads.xumo_streamId=99951375&ads.channelId=99951375&ads.channelName=BlueAntMediaHauntTV&ads.caid=BlueAntMediaHauntTV&ads.csid=xumo_web_BlueAntMediaHauntTV_ssai&ads.genre=Movie,Movies,FF,Entertainment,GV,Drama,GD&ads._fw_content_genre=Movie,Movies,FF,Entertainment,GV,Drama,GD&ads._fw_coppa=0&ads.xumo_contentId=4172&ads.xumo_contentName=BlueAntMediaHauntTV&ads.xumo_providerId=4172&ads.xumo_providerName=BlueAntMediaHauntTV&ads.asnw=&ads.xumo_channelName=BlueAntMediaHauntTV&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=65dc15b3-4297-4bff-b9a3-1ff2284da2d9&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3NkzNV0T/c-t.jpg" group-title="Animados | Variado",Cine | Terror (LATAM)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3NkzNV0T/c-t.jpg" group-title="Animados | Variado",Cine | Terror | 2 (LATAM)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pTWHWsBW/c-z.jpg" group-title="Animados | Variado",Cine | Zombies (LATAM)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pTWHWsBW/c-z.jpg" group-title="Animados | Variado",Cine | Zombies | 2 (LATAM)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/HkpH807H/ghost.jpg" group-title="Animados | Variado",Ghost Hunters | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951277/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951277&ads.xumo_streamId=99951277&ads.channelId=99951277&ads.channelName=lionsgateghosthunters&ads.caid=lionsgateghosthunters&ads.csid=xumo_desktopweb_lionsgateghosthunters_ssai&ads.genre=Entertainment,Drama,GV,GD&ads._fw_content_genre=Entertainment,Drama,GV,GD&ads._fw_coppa=0&ads.xumo_contentId=3976&ads.xumo_contentName=LionsgateGhostHunters&ads.xumo_providerId=3976&ads.xumo_providerName=LionsgateGhostHunters&ads.asnw=&ads.xumo_channelName=lionsgateghosthunters&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-5&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-id="5d81607ab737153ea3c1c80e" tvg-logo="https://i.postimg.cc/1zXs56ft/pluto-thea.jpg" group-title="Animados | Variado",Pluto TV | The Addams Family (US)
 https://jmp2.uk/plu-5d81607ab737153ea3c1c80e.m3u8
@@ -309,9 +321,11 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qRpKCV42/discovery-channel.jpg" group-title="Animados | Variado",Discovery Channel (ES)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0NHNJ3YV/discovery-f.jpg" group-title="Animados | Variado",Discovery | Familia (US)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnRMrzTD/discovery-fa.jpg" group-title="Animados | Variado",Discovery | Family (US)
+https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8CQxCrt7/disney.jpg" group-title="Animados | Variado",Disney Channel (US)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W4gff87p/disneyjr.jpg" group-title="Animados | Variado",Disney | Junior (US)
+https://tvsen5.aynaott.com/disney/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/pT24r19P/xd.jpg" group-title="Animados | Variado",Disney | XD (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnTvVq4z/dl-10.jpg" group-title="Animados | Variado",DLTV | 10 (TH)
@@ -548,6 +562,9 @@ https://tvstreaming.albpo.com/memfs/b55226da-30ec-434a-9090-166df8a37d5b.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6ptd18Vq/mercury.jpg" group-title="Animados | Variado",Mercury+ | Stirr (US)
 https://streams2.sofast.tv/sofastplayout/b7867c83-0c17-4de2-a74b-beb972c4f342_1000015693_HLS/master.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W3Pxxgc6/metvtoons.jpg" group-title="Animados | Variado",Me TV | Toons (US)
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tzXXzyH/mitv.jpg" group-title="Animados | Variado",Mi Televisión Clásica (LATAM)
 https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
 
@@ -783,12 +800,14 @@ https://cloudpro.servidoresdestream.com:8081/8020/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="USBB3200016HO" tvg-logo="https://i.ibb.co/RTpgGqkK/telemundo-a.jpg" group-title="Animados | Variado",Telemundo | Ahora | Samsung TV Plus (US)
 https://xumo-xumoent-ch827-uj0ch.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/15pk00qj/telemundo-aldia.jpg" group-title="Animados | Variado",Telemundo | Al día (US)
-https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/10a44c37-f976-4d2b-ab23-8637a7a094ca/3.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/15pk00qj/telemundo-aldia.jpg" group-title="Animados | Variado",Telemundo | Al día | Xumo [GeoBloqueo] (US)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99991747/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99991747&ads.xumo_streamId=99991747&ads.channelId=99991747&ads.asnw=169843&ads.afid=137391198&ads.sfid=16926452&ads.csid=xumo_web_TelemundoNewsSports_ssai_cro&ads._fw_coppa=0&ads.xumo_contentId=2561&ads.xumo_contentName=TelemundoNewsSports&ads.xumo_providerId=2561&ads.xumo_providerName=TelemundoNewsSports&ads.caid=TelemundoNewsSports&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_did=260592b1-c3da-4903-8a55-4f6395794b67&ads._fw_vcid2=512116:260592b1-c3da-4903-8a55-4f6395794b67&ads._fw_app_bundle=&ads._fw_app_store_url=&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads._fw_ifa_type=&ads.appName=XumoPlay&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J01BFggB/telemundo1.jpg" group-title="Animados | Variado",Telemundo (US)
 https://xumo-drct-ch836-57aiq.fast.nbcuni.com/live/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/J01BFggB/telemundo1.jpg" group-title="Animados | Variado",Telemundo | Opción (US)
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J01BFggB/telemundo1.jpg" group-title="Animados | Variado",Telemundo | Opción 2 (US)
+https://streaming.onnethn.com/TELEMUNDO/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J01BFggB/telemundo1.jpg" group-title="Animados | Variado",Telemundo | Opción 3 (US)
+https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mkxDLjxY/telemundo-PUERTO.jpg" group-title="Animados | Variado",Telemundo | Puerto Rico (PR)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jdzvqF07/punto2.jpg" group-title="Animados | Variado",Telemundo | Punto 2 | Puerto Rico (PR)
@@ -875,11 +894,13 @@ https://5ff3d9babae13.streamlock.net:443/ubyecbxnfd/ubyecbxnfd/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1RYB2ytx/univers2.jpg" group-title="Animados | Variado",Universo (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Animados | Variado",Univision (US)
-http://168.228.44.241:9997/play/a09d/index.m3u8
+https://streaming.onnethn.com/UNIVISION/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Animados | Variado",Univision | Opción 2 (LATAM)
-http://200.115.120.1:8000/play/ca372/index.m3u8
+http://168.228.44.241:9997/play/a09d/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Animados | Variado",Univision | Opción 3 (LATAM)
 http://138.121.15.230:9002/UNIVISION/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Animados | Variado",Univision | Opción 4 (LATAM)
+http://201.216.147.90:8729/play/a0pa
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g09jJDKT/uva.jpg" group-title="Animados | Variado",Uva TV (RD)
 https://www.uvatvhd.com/hls.php?file=live.m3u8
@@ -1297,9 +1318,6 @@ https://jmp2.uk/stvp-GBBC900014LW
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/prjdYf6R/gusto.jpg" group-title="Cultura | Educativo 🪐",Gusto TV (US)
 https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakuten.tv&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_classification=7&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_type=web&ads.device_year=&ads.env=prod&ads.gam_correlator=&ads.gdpr_consent=&ads.market=es&ads.os_language=&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.rtv_content_id=4114&ads.rtv_content_language=eng&ads.rtvid=271859&ads.streaming_id=24e268e0-27d5-4f3a-be97-69a043008659&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel=858
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/k5CS28xz/haunt.jpg" group-title="Cultura | Educativo 🪐",Haunt TV (US)
-https://jmp2.uk/stvp-USBC4400006BR
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mrpF14nB/hel.jpg" group-title="Cultura | Educativo 🪐",Hello Inspo | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-664296050e0ec7b4ce5eb290.m3u8
 
@@ -1563,6 +1581,9 @@ https://jmp2.uk/stvp-USBA3000043LH
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kg0HLkCL/sang.jpg" group-title="Cultura | Educativo 🪐",Sangre Fría | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-66842aa2cd6f1d3940941159.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/C54ZbGSJ/scid.jpg" group-title="Cultura | Educativo 🪐",Science Channel | Discovery (US)
+https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FKL8vzhB/science.jpg" group-title="Cultura | Educativo 🪐",Scientology Network (US)
 https://stream6.scientology.org/master.m3u8
@@ -2177,6 +2198,9 @@ https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae0
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L5NHbj7v/harley.jpg" group-title="Deportes | Aventura",Harley Davidson TV (US)
 https://hdtv.prod2.ioio.tv/broker/play/e529407a-cb61-45ce-a9ad-94f0ad5e0ad9.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d3nSTCCF/hbob.jpg" group-title="Deportes | Aventura",HBO Boxing | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951469/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951469&ads.xumo_streamId=99951469&ads.channelId=99951469&ads.channelName=WBDHBOBoxing&ads.caid=WBDHBOBoxing&ads.csid=xumo_web_WBDHBOBoxing_ssai&ads.genre=Sport,Sports,SA,SC,SE,SN&ads._fw_content_genre=Sport,Sports,SA,SC,SE,SN&ads._fw_coppa=0&ads.xumo_contentId=4315&ads.xumo_contentName=WBDHBOBoxing&ads.xumo_providerId=4315&ads.xumo_providerName=WBDHBOBoxing&ads.asnw=&ads.xumo_channelName=WBDHBOBoxing&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d166dd8f-7cad-4b22-9cab-b9d62941b383&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gkJH4Gb9/horsecountry.jpg" group-title="Deportes | Aventura",Horse & Country (US)
 https://hncfree-samsungau.amagi.tv/playlist.m3u8
@@ -2925,7 +2949,7 @@ https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/play
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T1qXxt1F/noticiast.jpg" group-title="Informativo",Noticias Telemundo | California (US)
 https://jmp2.uk/plu-65790feacbd0d60008fac87a.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7Y4XXSVP/univisionnoti.jpg" group-title="Informativo",Noticias Univision | 24/7 (US)
-https://linear-254.frequency.stream/mt/studio/254/hls/master/playlist_1280x720.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BQNjYTTy/not.jpg" group-title="Informativo",Notigram (MX)
 https://stream.oursnetworktv.com/latin/encoder32/playlist.m3u8
@@ -4253,7 +4277,7 @@ http://200.115.120.1:8000/play/ca0101/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xjPYZcHL/a3series.jpg" group-title="Películas | Series",A3 Series | Internacional | Opción 2 (ES)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tTDnRn7N/amc-us.jpg" group-title="Películas | Series",AMC | Network (US)
-
+https://tvsen6.aynaott.com/sdgavberybaebyA/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fyyJXTMS/amc-tr.jpg" group-title="Películas | Series",AMC | Thrillers (US)
 https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qqsLZVmd/amc-story.jpg" group-title="Películas | Series",AMC | Stories (US)
@@ -4276,9 +4300,6 @@ https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/x8TrtpFC/avi2.jpg" group-title="Películas | Series",AVI TV (PA)
 http://181.78.121.15:8000/play/a00f/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/GpkbCH6V/axnow.jpg" group-title="Películas | Series",AXS TV Now (US)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=922
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5ygbL5BY/az-clic.jpg" group-title="Películas | Series",AZ | Clic (MX)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4827
 
@@ -4290,6 +4311,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=4826
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YqMKnJFz/azint.jpg" group-title="Películas | Series",Azteca | Internacional (MX)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=4828
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YqMKnJFz/azint.jpg" group-title="Películas | Series",Azteca | Internacional | Opción 2 (MX)
+https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VvhPxkZY/bayres.jpg" group-title="Películas | Series",Bayres TV (AR)
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
@@ -4663,6 +4686,17 @@ https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5N0GzSJq/red-ma.jpg" group-title="Películas | Series",Made in Hollywood | Powered by Movie Fone TV | 2 (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-60db63d29ec966002c9ea6f0.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2yfYrgpw/mgm.jpg" group-title="Películas | Series",MGM+ (US)
+https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4N5cC565/mgm-a.jpg" group-title="Películas | Series",MGM | Action | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951572/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951572&ads.xumo_streamId=99951572&ads.channelId=99951572&ads.channelName=MGMPresentsAction&ads.caid=MGMPresentsAction&ads.csid=xumo_web_MGMPresentsAction_ssai&ads.genre=FF,A,Action,IAB1-5,GD,Drama&ads._fw_content_genre=FF,A,Action,IAB1-5,GD,Drama&ads._fw_coppa=0&ads.xumo_contentId=4493&ads.xumo_contentName=MGMPresentsAction&ads.xumo_providerId=4493&ads.xumo_providerName=MGMPresentsAction&ads.asnw=&ads.xumo_channelName=MGMPresentsAction&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=d3020778-8390-4ec6-b2d4-cf127d5ad5e8&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qBGqg7zD/mgm-b.jpg" group-title="Películas | Series",MGM | Celebrates Black Cinema | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951574/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951574&ads.xumo_streamId=99951574&ads.channelId=99951574&ads.channelName=MGMCelebratesBlackCinema&ads.caid=MGMCelebratesBlackCinema&ads.csid=xumo_web_MGMCelebratesBlackCinema_ssai&ads.genre=FF,IAB1-5,IAB14&ads._fw_content_genre=FF,IAB1-5,IAB14&ads._fw_coppa=0&ads.xumo_contentId=4495&ads.xumo_contentName=MGMCelebratesBlackCinema&ads.xumo_providerId=4495&ads.xumo_providerName=MGMCelebratesBlackCinema&ads.asnw=&ads.xumo_channelName=MGMCelebratesBlackCinema&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=babdf052-b9ad-4f3e-9a47-a8dd66ec4377&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RhYjqfft/mgm-p.jpg" group-title="Películas | Series",MGM | Presents | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951573/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951573&ads.xumo_streamId=99951573&ads.channelId=99951573&ads.channelName=MGMPresents&ads.caid=MGMPresents&ads.csid=xumo_web_MGMPresents_ssai&ads.genre=FF,IAB1-5&ads._fw_content_genre=FF,IAB1-5&ads._fw_coppa=0&ads.xumo_contentId=4494&ads.xumo_contentName=MGMPresents&ads.xumo_providerId=4494&ads.xumo_providerName=MGMPresents&ads.asnw=&ads.xumo_channelName=MGMPresents&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=e3710e7e-b8b0-4eb2-ac78-9b8fc1405b98&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ncPHQ9px/mgm-w.jpg" group-title="Películas | Series",MGM | Westerns | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951575/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951575&ads.xumo_streamId=99951575&ads.channelId=99951575&ads.channelName=MGMPresentsWesterns&ads.caid=MGMPresentsWesterns&ads.csid=xumo_web_MGMPresentsWesterns_ssai&ads.genre=Western,EW,Entertainment,GV,Drama,GD,Movie,Movies,FF&ads._fw_content_genre=Western,EW,Entertainment,GV,Drama,GD,Movie,Movies,FF&ads._fw_coppa=0&ads.xumo_contentId=4496&ads.xumo_contentName=MGMPresentsWesterns&ads.xumo_providerId=4496&ads.xumo_providerName=MGMPresentsWesterns&ads.asnw=&ads.xumo_channelName=MGMPresentsWesterns&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=761d7de6-48a0-4fd7-b9ca-64d9caca55cf&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPWn3hJQ/mave.jpg" group-title="Películas | Series",Maverick Black Cinema | Samsung TV Plus (US)
 https://jmp2.uk/stvp-USAJ3000007MT
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPWn3hJQ/mave.jpg" group-title="Películas | Series",Maverick Black Cinema | Tubi [Abre con VLC] (US)
@@ -5033,16 +5067,26 @@ https://jmp2.uk/stvp-ESBC2700011AZ
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zx3ck0w/vix-cineo.jpg" group-title="Películas | Series",Vix | Cine Oro (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Rqrpggxf/vix-cine.jpg" group-title="Películas | Series",Vix | Cine Retro (MX)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gcQ1PVDb/laf.jpg" group-title="Películas | Series",Vix | Como Dice El Dicho | Xumo (MX)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951564/hls/playlist.m3u8?ads.xumo_channelId=99951564&ads.xumo_streamId=99951564&ads.channelId=99951564&ads.channelName=TelevisaUnivisionElDicho_us&ads.xumo_channelName=TelevisaUnivisionElDicho&ads.caid=TelevisaUnivisionElDicho&ads.csid=xumo_web_TelevisaUnivisionElDicho_ssai&ads.genre=Drama,Comedy,GD,CV,GV,IAB1,IAB1-7,IAB6&ads._fw_content_genre=Drama,Comedy,GD,CV,GV,IAB1,IAB1-7,IAB6&ads._fw_coppa=0&ads.xumo_contentId=4478&ads.xumo_contentName=TelevisaUnivisionElDicho&ads.xumo_providerId=4478&ads.xumo_providerName=TelevisaUnivisionElDicho&ads._fw_ifa_type=&ads._fw_did=5bf1920a-e542-406a-a3aa-7366b904e9c6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jjndGjpb/vix-ga.jpg" group-title="Películas | Series",Vix | Galanes (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJdP3Jry/vix-gran.jpg" group-title="Películas | Series",Vix | Grandes Parejas (MX)
 https://linear-318.frequency.stream/mt/vizio/318/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/YCYR2jHc/vix-ja2.jpg" group-title="Películas | Series",Vix | Jaja (MX)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCBxPFnd/vix-ja2.jpg" group-title="Películas | Series",Vix | Jaja | Xumo (MX)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951565/hls/playlist.m3u8?ads.xumo_channelId=99951565&ads.xumo_streamId=99951565&ads.channelId=99951565&ads.channelName=TelevisaUnivisionJajaja_us&ads.xumo_channelName=TelevisaUnivisionJajaja&ads.caid=TelevisaUnivisionJajaja&ads.csid=xumo_web_TelevisaUnivisionJajaja_ssai&ads.genre=Comedy,CV,CS,GV,IAB1,IAB1-7,IAB1-4&ads._fw_content_genre=Comedy,CV,CS,GV,IAB1,IAB1-7,IAB1-4&ads._fw_coppa=0&ads.xumo_contentId=4479&ads.xumo_contentName=TelevisaUnivisionJajaja&ads.xumo_providerId=4479&ads.xumo_providerName=TelevisaUnivisionJajaja&ads._fw_ifa_type=&ads._fw_did=a766d622-55bc-486d-b9b5-5bd4d6fb58b4&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gcQ1PVDb/laf.jpg" group-title="Películas | Series",Vix | La Fea Más Bella | Xumo (MX)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951568/hls/playlist.m3u8?ads.xumo_channelId=99951568&ads.xumo_streamId=99951568&ads.channelId=99951568&ads.channelName=TelevisaUnivisionLaFeaMasBella_us&ads.xumo_channelName=TelevisaUnivisionLaFeaMasBella&ads.caid=TelevisaUnivisionLaFeaMasBella&ads.csid=xumo_web_TelevisaUnivisionLaFeaMasBella_ssai&ads.genre=Drama,Romance,Comedy,GD,DD,CV,IAB1,IAB1-7,IAB14&ads._fw_content_genre=Drama,Romance,Comedy,GD,DD,CV,IAB1,IAB1-7,IAB14&ads._fw_coppa=0&ads.xumo_contentId=4482&ads.xumo_contentName=TelevisaUnivisionLaFeaMasBella&ads.xumo_providerId=4482&ads.xumo_providerName=TelevisaUnivisionLaFeaMasBella&ads._fw_ifa_type=&ads._fw_did=97a324dd-6f88-4a82-ab3b-d4c0fcb7886f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wj83kgCb/vix-novelas.jpg" group-title="Películas | Series",Vix | Novelas de Romance (MX)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/13v462Q8/vix-re.jpg" group-title="Películas | Series",Vix | Rebelde (MX)
 https://linear-335.frequency.stream/mt/vizio/335/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/j2M5L8dN/una.jpg" group-title="Películas | Series",Vix | Una Familia de 10 | Xumo (MX)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951566/hls/playlist.m3u8?ads.xumo_channelId=99951566&ads.xumo_streamId=99951566&ads.channelId=99951566&ads.channelName=TelevisaUnivisionUnaFamiliadeDiez_us&ads.xumo_channelName=TelevisaUnivisionUnaFamiliadeDiez&ads.caid=TelevisaUnivisionUnaFamiliadeDiez&ads.csid=xumo_web_TelevisaUnivisionUnaFamiliadeDiez_ssai&ads.genre=Comedy,Family,CS,CV,GD,IAB1,IAB1-7,IAB6&ads._fw_content_genre=Comedy,Family,CS,CV,GD,IAB1,IAB1-7,IAB6&ads._fw_coppa=0&ads.xumo_contentId=4480&ads.xumo_contentName=TelevisaUnivisionUnaFamiliadeDiez&ads.xumo_providerId=4480&ads.xumo_providerName=TelevisaUnivisionUnaFamiliadeDiez&ads._fw_ifa_type=&ads._fw_did=5039e581-95a3-4f24-a6a5-728d67c3437f&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Dw4G6xpB/vix-vi.jpg" group-title="Películas | Series",Vix | Villanos de Pareja (MX)
 
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FRb3tRRz/wb-a.jpg" group-title="Películas | Series",WB TV | At The Movies | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951603/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951603&ads.xumo_streamId=99951603&ads.channelId=99951603&ads.channelName=WBDAtTheMovies&ads.caid=WBDAtTheMovies&ads.csid=xumo_web_WBDAtTheMovies_ssai&ads.genre=Entertainment,GV&ads._fw_content_genre=Entertainment,GV&ads._fw_coppa=0&ads.xumo_contentId=4549&ads.xumo_contentName=WBDAtTheMovies&ads.xumo_providerId=4549&ads.xumo_providerName=WBDAtTheMovies&ads.asnw=&ads.xumo_channelName=WBDAtTheMovies&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=303426cf-5eb8-4e9a-aeca-adf16c4eecb2&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FRb3tRRz/wb-a.jpg" group-title="Películas | Series",WB TV | At The Movies [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/c24f15d1-f67e-4534-bfde-76b9a1b74360/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wBHr8txB/wb-c.jpg" group-title="Películas | Series",WB TV | Chasing Criminals [Abre con VLC] (US)
@@ -5130,7 +5174,7 @@ https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3yxZkjy/nick2.jpg" group-title="Premium | Latino",Nickelodeon (LATAM)
 http://190.108.91.206:9050/play/a0a5/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3yxZkjy/nick2.jpg" group-title="Premium | Latino",Nickelodeon | Opción 2 (LATAM)
-http://181.209.105.115:2525/play/nickelodeon/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W3yxZkjy/nick2.jpg" group-title="Premium | Latino",Nickelodeon | Opción 3 (LATAM)
 
 
@@ -5153,6 +5197,8 @@ http://168.228.44.241:9997/play/a031/index.m3u8
 http://200.115.120.1:8000/play/ca090/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgXZpWWw/tooncast.jpg" group-title="Premium | Latino",Tooncast | Opción 4 (LATAM)
 http://45.171.64.30:6060/play/a02v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgXZpWWw/tooncast.jpg" group-title="Premium | Latino",Tooncast | Opción 5 (LATAM)
+https://streaming.onnethn.com/TOONCAST/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CKTnNmWF/cartoonito.jpg" group-title="Premium | Latino",Cartoonito (LATAM)
 http://168.228.44.241:9997/play/a07k/index.m3u8
@@ -5216,9 +5262,9 @@ http://181.78.12.119:16123/play/ch75/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Fs0ZSStn/adultsw-im.jpg" group-title="Premium | Latino",Adult Swim | Opción 2 (LATAM)
 http://138.121.15.230:9002/ADULT-SWIM/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Fs0ZSStn/adultsw-im.jpg" group-title="Premium | Latino",Adult Swim | Opción 3 (LATAM)
-http://200.115.120.1:8000/play/ca068/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Fs0ZSStn/adultsw-im.jpg" group-title="Premium | Latino",Adult Swim | Opción 4 (LATAM)
 https://cablered.iptvperu.tv:1936/cablered/adultswing_new/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Fs0ZSStn/adultsw-im.jpg" group-title="Premium | Latino",Adult Swim | Opción 4 (LATAM)
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/htK7TTqG/adultsw-imx.jpg" group-title="Premium | Latino",Adult Swim (MX)
 http://200.115.120.1:8000/play/ca081/index.m3u8
@@ -5230,15 +5276,16 @@ http://168.228.44.241:9997/play/a081/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yxnqzfnP/hbo.jpg" group-title="Premium | Latino",HBO | Opción 3 (LATAM)
 http://45.171.64.30:6060/play/a00h/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpWcyVz9/hbo-3.jpg" group-title="Premium | Latino",HBO | Diferido (LATAM)
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpWcyVz9/hbo-3.jpg" group-title="Premium | Latino",HBO | Opción 2 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpWcyVz9/hbo-3.jpg" group-title="Premium | Latino",HBO | Opción 4 (LATAM)
+https://streaming.onnethn.com/HBO/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpWcyVz9/hbo-3.jpg" group-title="Premium | Latino",HBO | Opción 5 (LATAM)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="Premium | Latino",HBO | 2 (LATAM)
 http://corgol.com@45.228.234.30:16000/play/a009
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="Premium | Latino",HBO | 2 | Opción 2 (LATAM)
-http://168.228.44.241:9997/play/a00c/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="Premium | Latino",HBO | 2 | Opción 3 (LATAM)
 http://45.171.64.30:6060/play/a00i/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J0PDnYRj/hbo2-v.jpg" group-title="Premium | Latino",HBO | 2 | Opción 3 (LATAM)
+https://streaming.onnethn.com/HBO2/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L5jJtpw1/hbo-plusx.jpg" group-title="Premium | Latino",HBO | Plus (LATAM)
 http://45.228.234.30:16000/play/a00a/index.m3u8
@@ -5301,14 +5348,14 @@ https://cablered.iptvperu.tv:1936/cablered/cinecanal_new/playlist.m3u8
 http://181.78.23.26:45000/play/a02y
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tJWZYnMX/cinemax-la.jpg" group-title="Premium | Latino",Cinemax | Opción 2 (LATAM)
 http://168.228.44.241:9997/play/a02r/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Diferido (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Opción 2 (LATAM)
 http://200.115.120.1:8000/play/ca122/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Diferido | Opción 2 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Opción 3 (LATAM)
 http://corgol.com@45.228.234.30:16000/play/a027
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Diferido 2 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Opción 4 (LATAM)
 http://45.171.64.30:6060/play/a04a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/W45TsBrk/cinem.jpg" group-title="Premium | Latino",Cinemax | Opción 5 (LATAM)
+https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jj18vRqY/space.jpg" group-title="Premium | Latino",Space (LATAM)
 http://45.228.234.30:16000/play/a02e/index.m3u8
@@ -5317,29 +5364,24 @@ http://168.228.44.241:9997/play/a02x/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jj18vRqY/space.jpg" group-title="Premium | Latino",Space | Opción 3 (LATAM)
 https://cablered.iptvperu.tv:1936/cablered/space_new/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/K89wPQLT/space2.jpg" group-title="Premium | Latino",Space | Diferido (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/K89wPQLT/space2.jpg" group-title="Premium | Latino",Space | Opción 4 (LATAM)
 http://181.78.23.26:45000/play/a031
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/K89wPQLT/space2.jpg" group-title="Premium | Latino",Space | Opción 2 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tCG5YcST/space3.jpg" group-title="Premium | Latino",Space | Opción 5 (LATAM)
 http://200.10.30.241:8000/play/a01m/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tCG5YcST/space3.jpg" group-title="Premium | Latino",Space | Diferido 2 (LATAM)
-
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zG12sTxP/parampride.jpg" group-title="Premium | Latino",Paramount Network (LATAM)
-http://181.209.105.115:2525/play/paramount/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zG12sTxP/parampride.jpg" group-title="Premium | Latino",Paramount Network | Opción 2 (LATAM)
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE (LATAM)
 http://190.60.37.118:4000/play/a02d
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE | Opción 2 (LATAM)
 http://45.228.234.30:16000/play/a05g/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE | Opción 3 (LATAM)
-http://181.78.12.119:16123/play/ch14/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE | Opción 4 (LATAM)
 http://168.228.44.241:9997/play/a019/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE | Opción 5 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE | Opción 4 (LATAM)
 https://cablered.iptvperu.tv:1936/cablered/dhe_new/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/43PBNJwH/DHE.jpg" group-title="Premium | Latino",DHE | Opción 5 (LATAM)
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/523mnXy2/multipremier.jpg" group-title="Premium | Latino",Multipremier (LATAM)
 http://corgol.com@45.228.234.30:16000/play/a025
@@ -5358,22 +5400,22 @@ https://cablered.iptvperu.tv:1936/cablered/universalchannel_new/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/jqgmGjnJ/universaltv.jpg" group-title="Premium | Latino",Universal | Opción 2 (LATAM)
 http://45.171.64.30:6060/play/a046/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2bqXLdk/univ2.jpg" group-title="Premium | Latino",Universal | Diferido (LATAM)
-http://181.78.23.26:45000/play/a007
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2bqXLdk/univ2.jpg" group-title="Premium | Latino",Universal | Opción 2 (LATAM)
-http://181.205.130.194:4000/play/a06f
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2bqXLdk/univ2.jpg" group-title="Premium | Latino",Universal | Opción 3 (LATAM)
+http://181.78.23.26:45000/play/a007
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2bqXLdk/univ2.jpg" group-title="Premium | Latino",Universal | Opción 4 (LATAM)
+http://181.205.130.194:4000/play/a06f
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2bqXLdk/univ2.jpg" group-title="Premium | Latino",Universal | Opción 5 (LATAM)
 http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dKG5dTb/univ3.jpg" group-title="Premium | Latino",Universal | Diferido 2 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dKG5dTb/univ3.jpg" group-title="Premium | Latino",Universal | Opción 6 (LATAM)
 http://168.228.44.241:9997/play/a02n/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dKG5dTb/univ3.jpg" group-title="Premium | Latino",Universal | Opción 2 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/4dKG5dTb/univ3.jpg" group-title="Premium | Latino",Universal | Opción 7 (LATAM)
 http://corgol.com@45.228.234.30:16000/play/a023
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="Premium | Latino",Studio Universal (LATAM)
 http://corgol.com@45.228.234.30:16000/play/a028
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="Premium | Latino",Studio Universal | Opción 2 (LATAM)
-http://38.44.109.41:8003/play/a03e
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="Premium | Latino",Studio Universal | Opción 3 (LATAM)
 http://168.228.44.241:9997/play/a064/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VNFmMcGB/studiouniversal.jpg" group-title="Premium | Latino",Studio Universal | Opción 4 (LATAM)
@@ -5382,6 +5424,7 @@ http://45.171.64.30:6060/play/a02b/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NML4nXBH/studiou.jpg" group-title="Premium | Latino",Studio Universal | Diferido (LATAM)
 http://187.102.210.46/universo/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NML4nXBH/studiou.jpg" group-title="Premium | Latino",Studio Universal | Opción 2 (LATAM)
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/SxrgD3gk/universal-cinema.jpg" group-title="Premium | Latino",Universal | Cinema | Este (LATAM)
 http://45.228.234.30:16000/play/a06c/index.m3u8
@@ -5477,7 +5520,7 @@ http://45.171.64.30:6060/play/a013/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2Z2jkJY/golden-edge.jpg" group-title="Premium | Latino",Golden | Edge | Opción 2 (LATAM)
 http://181.78.12.119:16123/play/ch47/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y2Z2jkJY/golden-edge.jpg" group-title="Premium | Latino",Golden | Edge | Opción 3 (LATAM)
-http://190.61.47.54:8000/play/a025/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fbQL79RV/golden-premier.jpg" group-title="Premium | Latino",Golden | Premier 1 (LATAM)
 http://168.228.44.241:9997/play/a06m/index.m3u8
@@ -5511,26 +5554,18 @@ http://181.205.130.194:4000/play/a06k
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="Premium | Latino",Star Channel | Opción 3 (LATAM)
 http://45.228.234.30:16000/play/a01n/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="Premium | Latino",Star Channel | Opción 4 (LATAM)
-http://190.61.47.54:8000/play/a035/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/DyTkkpGP/star2.jpg" group-title="Premium | Latino",Star Channel | Opción 5 (LATAM)
 http://168.228.44.241:9997/play/a03a/index.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/k57DLsLs/starchannel.jpg" group-title="Premium | Latino",Star Channel | Diferido (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/k57DLsLs/starchannel.jpg" group-title="Premium | Latino",Star Channel | Opción 5 (LATAM)
 https://cablered.iptvperu.tv:1936/cablered/starchannel_new/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/m2HgpJpC/warner.jpg" group-title="Premium | Latino",Warner (LATAM)
 http://181.205.130.194:4000/play/a07f
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/m2HgpJpC/warner.jpg" group-title="Premium | Latino",Warner | Opción 2 (LATAM)
-http://200.115.120.1:8000/play/ca072/index.m3u8
-
+http://45.171.64.30:6060/play/a03b/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yd06wJx9/war2.jpg" group-title="Premium | Latino",Warner | Opción 3 (LATAM)
 http://45.228.234.30:16000/play/a01o/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZRHQf7Sj/wbd.jpg" group-title="Premium | Latino",Warner | Opción 4 (LATAM)
 http://168.228.44.241:9997/play/a03b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZRHQf7Sj/wbd.jpg" group-title="Premium | Latino",Warner | Opción 5 (LATAM)
-http://45.171.64.30:6060/play/a03b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d1dVsRjz/war4.jpg" group-title="Premium | Latino",Warner | Diferido 3 (LATAM)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BnzGyLfz/amc-b.jpg" group-title="Premium | Latino",AMC (LATAM)
 http://168.228.44.241:9997/play/a03y/index.m3u8
@@ -5579,12 +5614,10 @@ http://45.171.64.30:6060/play/a02g/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT (LATAM)
 http://181.78.23.26:45000/play/a00a
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT | Opción 2 (LATAM)
-http://38.44.109.41:8003/play/a01v
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT | Opción 3 (LATAM)
 http://138.121.15.230:9002/TNT/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT | Opción 4 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT | Opción 3 (LATAM)
 http://168.228.44.241:9997/play/a05s/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT | Opción 5 (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WpS2wj5J/tntp.jpg" group-title="Premium | Latino",TNT | Opción 4 (LATAM)
 https://cablered.iptvperu.tv:1936/cablered/tnt_new/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MT2whpcS/tnt-series.jpg" group-title="Premium | Latino",TNT | Series (LATAM)
@@ -5828,14 +5861,10 @@ https://cablered.iptvperu.tv:1936/cablered/espn7_new/playlist.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tmZ7mGy/TNTsport.jpg" group-title="Premium | Latino",TNT Sports (CL)
-http://45.173.231.22:8000/play/a081/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tmZ7mGy/TNTsport.jpg" group-title="Premium | Latino",TNT Sports | Premium (CL)
-http://45.173.231.22:8000/play/a06f/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1tmZ7mGy/TNTsport.jpg" group-title="Premium | Latino",TNT Sports | Premium | Opción 2 (CL)
 
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rmnKsGd5/gol.jpg" group-title="Premium | Latino",Gol Classics (ES)
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zSRwwSB/GOLtv.jpg" group-title="Premium | Latino",Gol TV (LATAM)
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zSRwwSB/GOLtv.jpg" group-title="Premium | Latino",Gol TV | Opción 2 (LATAM)
@@ -5857,16 +5886,19 @@ https://cablered.iptvperu.tv:1936/cablered/telemundo_new/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PrCSKTtM/telemundo-internacional.jpg" group-title="Premium | Latino",Telemundo | Miami (US)
 http://168.228.44.241:9997/play/a07c/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Premium | Latino",Univision | Latino (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jjtTL5fh/telemundod.jpg" group-title="Premium | Latino",Telemundo | Deportes Ahora (US)
+https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/6a4c908e-7980-4fcb-93e3-584472a5f9a3/4.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Premium | Latino",Univision | Latino (LATAM)
+http://200.115.120.1:8000/play/ca372/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/1zSFgjW5/univisio2.jpg" group-title="Premium | Latino",Univision | Latino | Opción 2 (LATAM)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gkMW5v6P/Lasestrellas.jpg" group-title="Premium | Latino",Las Estrellas | Internacional (MX)
 http://181.78.23.26:45000/play/a01q
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gkMW5v6P/Lasestrellas.jpg" group-title="Premium | Latino",Las Estrellas | Internacional | Opción 2 (MX)
-http://190.61.47.54:8000/play/a022/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/gkMW5v6P/Lasestrellas.jpg" group-title="Premium | Latino",Las Estrellas | Internacional | Opción 3 (MX)
 http://168.228.44.241:9997/play/a077/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/gkMW5v6P/Lasestrellas.jpg" group-title="Premium | Latino",Las Estrellas | Internacional | Opción 3 (MX)
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C1tBgByM/caracol.jpg" group-title="Premium | Latino",Caracol (CO)
 http://181.78.23.26:45000/play/a02g
@@ -6035,6 +6067,9 @@ https://jmp2.uk/stvp-USBD50000048H
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/j2mGyngR/can.jpg" group-title="Mas Series 🧟",Cantinflas y sus amigos | Animado (LATAM)
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/mDg9gFT9/cas.jpg" group-title="Mas Series 🧟",Caso Cerrado | Xumo (US)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99991749/hls/master.m3u8?ads.xumo_channelId=99991749&ads.xumo_streamId=99991749&ads.channelId=99991749&ads.asnw=169843&ads.afid=137391198&ads.sfid=16926452&ads.csid=xumo_web_TelemundoScripted_ssai_cro&ads._fw_content_genre=Romance,Entertainment&ads._fw_coppa=0&ads.xumo_contentId=2562&ads.xumo_contentName=TelemundoScripted&ads.xumo_providerId=2562&ads.xumo_providerName=TelemundoScripted&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_ifa_type=&ads._fw_did=1463663f-948a-4393-96d7-f1037a607a77&ads._fw_vcid2=512116:1463663f-948a-4393-96d7-f1037a607a77&ads._fw_content_category=&ads.appName=xumoplay&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads.xumo_platform=web&ads._fw_app_store_url=
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/j2dGtMND/catdog.jpg" group-title="Mas Series 🧟",CatDog (LATAM)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FR9106tB/cau.jpg" group-title="Mas Series 🧟",Caught On Tape | by A&E (US)
@@ -6093,8 +6128,10 @@ https://jmp2.uk/stvp-USBC3900021HS
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4yJkdyt5/dead.jpg" group-title="Mas Series 🧟",Deadliest Catch | Warner Bros TV (US)
 https://i.mjh.nz/.r/sky-fast2.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6wv3ndx/dealornodeal.jpg" group-title="Mas Series 🧟",Deal or No Deal | Tubi [Abre con VLC] (US)
-https://live-manifest.production-public.tubi.io/live/7d2f308c-8fdb-4dc5-8736-3c293bdf5a65/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6wv3ndx/dealornodeal.jpg" group-title="Mas Series 🧟",Deal or No Deal | Xumo (US)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hvDWt37c/deal.jpg" group-title="Mas Series 🧟",Deal Zone | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951553/hls/playlist.m3u8?ads.xumo_channelId=99951553&ads.xumo_streamId=99951553&ads.channelId=99951553&ads.channelName=AEDealZone_us&ads.xumo_channelName=AEDealZone&ads.caid=AEDealZone&ads.csid=xumo_web_AEDealZone_ssai&ads.genre=Reality-TV,IAB-1&ads._fw_content_genre=Reality-TV,IAB-1&ads._fw_coppa=0&ads.xumo_contentId=4396&ads.xumo_contentName=AEDealZone&ads.xumo_providerId=4396&ads.xumo_providerName=AEDealZone&ads._fw_ifa_type=&ads._fw_did=b41750e1-e7d1-4697-b3f7-ab3493aebee1&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d32wL3nb/hi.jpg" group-title="Mas Series 🧟",Death Note y Elfen Lied | Híbrido (LATAM)
 https://183.giatvcdn.com/giatvplayout7/giatv-212089/playlist.m3u8
@@ -6750,6 +6787,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Bt0yrx3/tvon.jpg" group-title="Mas Series 🧟",TV One | Crime & Justice | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/e584c8c3-a4c4-4281-afd7-999492abcc23/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/c4wvZcfz/universalm.jpg" group-title="Mas Series 🧟",Universal | Movies | Xumo (US)
+https://d4whmvwm0rdvi.cloudfront.net/10007/99991621/hls/master.m3u8?ads.xumo_channelId=99991621&ads.asnw=169843&ads.afid=158702674&ads.sfid=16926435&ads.csid=xumo_web_rottentomatoesrttv_ssai_cro&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_coppa=0&ads._fw_did=56883c1c-913b-4144-92c0-e80608d0a270&ads._fw_vcid2=512116:56883c1c-913b-4144-92c0-e80608d0a270&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads._fw_deviceType=3-Connected_TV&ads.appVersion=1.0.0&ads.appName=XumoPlay&ads.xumo_contentId=2659&ads.xumo_contentName=RottenTomatoesRTTV&ads.xumo_providerId=2659&ads.xumo_providerName=RottenTomatoesRTTV&ads.channelId=99991621&ads._fw_ifa_type=
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Vsh4L4pJ/uni-a.jpg" group-title="Mas Series 🧟",Universal | Action (US)
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
@@ -14106,7 +14146,7 @@ https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8
 http://media4.tripsmarter.com:1935/LiveTV/ACVBHD/chucklist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0Qg9bkdS/axs.jpg" group-title="Estados Unidos",AXS TV (US)
-https://dikcfc9915kp8.cloudfront.net/hls/1080p/playlist.m3u8
+https://tvsen6.aynaott.com/axs/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wB7HjtCF/ba.jpg" group-title="Estados Unidos",Banning | City TV (US)
 https://vbfast-c.viebit.com/072e341f-100d-4da1-9c18-65370ebf35c6/playlist.m3u8
@@ -14201,9 +14241,6 @@ https://jmp2.uk/stvp-USBD7000145C
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DycjL40w/date.jpg" group-title="Estados Unidos",Dateline (US)
 https://jmp2.uk/stvp-ESBD3700001S0
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/Qd8kLjmj/dealornodeal.jpg" group-title="Estados Unidos",Deal or No Deal | Pluto TV (US)
-http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5e9debf8c881310007d7bde1/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/j5Tq4R75/dm.jpg" group-title="Estados Unidos",DeFiance Media | Glewed TV (US)
 https://amg01529-defiancetv-defiancemedia-glewed-tre8x.amagi.tv/playlist.m3u8
 
@@ -14239,6 +14276,9 @@ http://failarmy-international-in.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9Mq86h3p/fox.jpg" group-title="Estados Unidos",FOX (US)
 https://tinyurl.com/mvc4hp2d
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/9Mq86h3p/fox.jpg" group-title="Estados Unidos",FOX | Opción 2 (US)
+https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9Mq86h3p/fox.jpg" group-title="Estados Unidos",FOX | Miami (US)
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ZLYJFqV/fox5n.jpg" group-title="Estados Unidos",FOX | 5 | New York (US)
@@ -14263,14 +14303,19 @@ http://23.237.104.106:8080/USA_FX/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hGWbZ7pK/fyi.jpg" group-title="Estados Unidos",FYI (US)
 
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vZ91fGZF/galavi.jpg" group-title="Estados Unidos",Galavisión (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/T24vg4JF/games.jpg" group-title="Estados Unidos",Game Show Network (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BvSmh2Tk/get.jpg" group-title="Estados Unidos",Get (US)
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/0NJ0DB3J/great.jpg" group-title="Estados Unidos",Great Entertainment Television (US)
+https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L5yvDdSZ/history-la.jpg" group-title="Estados Unidos",History (US)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MTpQrqGJ/Hgtv.jpg" group-title="Estados Unidos",HGTV (US)
+https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/xTn1JgVz/hln.jpg" group-title="Estados Unidos",HLN (US)
 http://23.237.104.106:8080/USA_HLN/index.m3u8
@@ -14298,6 +14343,9 @@ https://content.jwplatform.com/live/broadcast/oe7UD7Ag.m3u8
 https://content.jwplatform.com/live/broadcast/RW3cCwlw.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zfM54NBk/jtv.jpg" group-title="Estados Unidos",Jewelry TV | Español (US)
 https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/72b5a55e4c35445f9e742871aa0aefa2/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rpJFn8vd/laff2.jpg" group-title="Estados Unidos",Laff (US)
+https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/2SLbt3tt/lifetimp.jpg" group-title="Estados Unidos",Lifetime (US)
 
@@ -14432,12 +14480,14 @@ https://tscstreaming-lh.akamaihd.net/i/TSCLiveStreaming_1@91031/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d1xsJt8W/theweatherchannel2.jpg" group-title="Estados Unidos",The Weather Channel (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BQwHYKh8/tlc.jpg" group-title="Estados Unidos",TLC (US)
-
+https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3R76X44d/tnt.jpg" group-title="Estados Unidos",TNT (US)
-
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/FHSdVs81/tfh.jpg" group-title="Estados Unidos",Trailers From Hell (US)
 https://bec-trailersfromhell-1-us.plex.wurl.tv/4300.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/SKNpKcvy/travelc.jpg" group-title="Estados Unidos",Travel Channel (US)
+https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tgT80wGw/thu.jpg" group-title="Estados Unidos",True History | Glewed TV (US)
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
@@ -14610,7 +14660,7 @@ http://45.171.108.253:8888/ATV/index.m3u8
 https://tv.webmedialive.com/azatvhn/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bNRB5VzQ/tvazteca-honduras.jpg" group-title="Honduras",Azteca | Honduras (HN)
-https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
+https://streaming.onnethn.com/AZTECA_HONDURAS/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1ByKDRw/CAMPUS.jpg" group-title="Honduras",Campus TV (HN)
 https://5e85d90130e77.streamlock.net/6052/6052/chunklist_w1822823378.m3u8
