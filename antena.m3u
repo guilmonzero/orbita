@@ -2,7 +2,7 @@
 #EXTINF:-1 GUILMONZERO LISTA TV PLUS - GRATIS - Mi contacto: guilmoncr@yahoo.com - Youtube/Instagram/Twitter/TikTok: @Guilmonzero
 #EXTINF:-1 Para disfrutar de los canales y abrir correctamente, añade esta dirección a la aplicación IPTV PRO una vez instalada, disponible GRATIS en Google Play o bien descargala sin anuncios y completa acá: https//bit.ly/orbitaxpp  Compactible para todos tus dispositivos con Android y Google TV, TVBox, ect... 
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kBn99zh/orbi2025.jpg" tvg-chno="01" group-title="Animados | Variado",Órbita by GUILMONZERO | Sigue Actualizando 21.12.26
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/8kBn99zh/orbi2025.jpg" tvg-chno="01" group-title="Animados | Variado",Órbita by GUILMONZERO | Sigue Actualizando 26.12.26
 https://ia600809.us.archive.org/18/items/orbita-guilmonzero-iptv-gratis-sigue-actualizando_202604/%5B%C3%92rbita%20%40guilmonzero%5D%20IPTV%20Gratis%20-%20Sigue%20Actualizando.mp4
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/ZK4Lv6F0/crimen.jpg" group-title="Animados | Variado",Crímenes Reales | Rakuten TV (ES)
@@ -141,6 +141,9 @@ https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="608049aefa2b8ae93c2c3a63-5ef11486d33ab9004048a1cd" tvg-logo="https://i.postimg.cc/wMP2FMQ5/alway.jpg" group-title="Animados | Variado",Always Funny | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/6181c031-9a68-4206-b0e6-7655f96ab6bc/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/85jyQj7j/all.jpg" group-title="Animados | Variado",All Babies Channel | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991253/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991253&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=HooplaKids&ads.csid=xumo_desktopweb_HooplaKids_ssai&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_coppa=1&ads.genre=Family%2CComedy%2CAnimation&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_genre=Kids&ads._fw_content_rating=TV-Y&ads.xumo_contentId=186&ads.xumo_contentName=HooplaKids&ads.xumo_providerId=186&ads.xumo_providerName=HooplaKids&ads._fw_deviceMake=&ads._fw_device_model=&ads.channelId=99991253&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appName=xumo&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Qxh6XsYC/alp.jpg" group-title="Animados | Variado",Alpha TV (AR)
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8?did=b2201035844768f58630b7eef
@@ -489,6 +492,9 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tTFp0P2H/kidssl.jpg" group-title="Animados | Variado",Kids TV | LG (US)
 https://jansonmedia-kidstv-1-us.lg.wurl.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/d11Mxs2g/kidstv.jpg" group-title="Animados | Variado",Kids TV | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991107/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991107&ads.xumo_streamId=99991107&ads.channelId=99991107&ads.channelName=XumoFreeKidsTV&ads.caid=XumoFreeKidsTV&ads.csid=xumo_desktopweb_XumoFreeKidsTV_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=5&ads.xumo_contentName=XumoFreeKidsTV&ads.xumo_providerId=5&ads.xumo_providerName=XumoFreeKidsTV&ads.asnw=&ads.xumo_channelName=XumoFreeKidsTV&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
+
 #EXTINF:-1 tvg-id="ESAJ38000046O" tvg-logo="https://i.postimg.cc/tCnXYTcM/kidsp.jpg" group-title="Animados | Variado",Kids TV | Pluto TV (ES)
 https://jmp2.uk/stvp-ESAJ38000046O
 
@@ -499,6 +505,9 @@ https://v2.tustreaming.cl/lcomarcatv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgVdvYs9/lades.jpg" group-title="Animados | Variado",La Descarga TV (US)
 https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/jdbwTvS2/laff.jpg" group-title="Animados | Variado",Laff More | LG (US)
+https://wurlewscripps.global.transmit.live/hls/68faa8c23714adc3f0f25388/v1/scripps_laffmore_1/lg_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/gkRqfhfh/lanuestra.jpg" group-title="Animados | Variado",La Nuestra (CL)
 https://jireh-5-hls-video-us-isp.dps.live/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/ln/livestream1/chunks.m3u8
@@ -2263,6 +2272,8 @@ https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bvNJH9D0/megasp.jpg" group-title="Deportes | Aventura",Mega Sport (CR)
 https://video20.klm99.com:3703/live/megasportlive.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/WzdhX1vB/mons.jpg" group-title="Deportes | Aventura",Monster Jam | LG (US)
+https://wurlspacemob.global.transmit.live/hls/6866cf7dd9fb5876ff1673c8/v1/answermedia_monsterjam_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WzdhX1vB/mons.jpg" group-title="Deportes | Aventura",Monster Jam | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-6615885e1eabecf2c9d56495.m3u8
 
@@ -6006,8 +6017,8 @@ https://jmp2.uk/stvp-USBC10000129R
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/wTQXspjb/bad.jpg" group-title="Mas Series 🧟",Bad Girls Club (US)
 https://xumo-xumoent-vc-118-jed5p.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/tJSR26Ys/bar.jpg" group-title="Mas Series 🧟",Barney (LATAM)
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tJSR26Ys/bar.jpg" group-title="Mas Series 🧟",Barney and Friends | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951584/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951584&ads.xumo_streamId=99951584&ads.channelId=99951584&ads.channelName=WildbrainBarneyAndFriends&ads.caid=WildbrainBarneyAndFriends&ads.csid=xumo_desktopweb_WildbrainBarneyAndFriends_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=4515&ads.xumo_contentName=WildbrainBarneyAndFriends&ads.xumo_providerId=4515&ads.xumo_providerName=WildbrainBarneyAndFriends&ads.asnw=&ads.xumo_channelName=WildbrainBarneyAndFriends&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_rating=TV-Y&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5NyQyc4q/bat2.jpg" group-title="Mas Series 🧟",Batman (LATAM)
 
@@ -6129,6 +6140,9 @@ https://jmp2.uk/stvp-USBC3900021HS
 https://i.mjh.nz/.r/sky-fast2.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6wv3ndx/dealornodeal.jpg" group-title="Mas Series 🧟",Deal or No Deal | Xumo (US)
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/hvDWt37c/deal.jpg" group-title="Mas Series 🧟",Deal Zone | LG (US)
+https://aenetworks.global.transmit.live/hls/68b7739a2bcf083f5d65622d/v1/aenetworks_dealzone_1/lg_us/latest/main/hls/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hvDWt37c/deal.jpg" group-title="Mas Series 🧟",Deal Zone | Xumo (US)
 https://dbrb49pjoymg4.cloudfront.net/10001/99951553/hls/playlist.m3u8?ads.xumo_channelId=99951553&ads.xumo_streamId=99951553&ads.channelId=99951553&ads.channelName=AEDealZone_us&ads.xumo_channelName=AEDealZone&ads.caid=AEDealZone&ads.csid=xumo_web_AEDealZone_ssai&ads.genre=Reality-TV,IAB-1&ads._fw_content_genre=Reality-TV,IAB-1&ads._fw_coppa=0&ads.xumo_contentId=4396&ads.xumo_contentName=AEDealZone&ads.xumo_providerId=4396&ads.xumo_providerName=AEDealZone&ads._fw_ifa_type=&ads._fw_did=b41750e1-e7d1-4697-b3f7-ab3493aebee1&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=XumoPlay
@@ -6275,8 +6289,8 @@ https://jmp2.uk/stvp-USBB3500003D6
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8zJT3qD5/far.jpg" group-title="Mas Series 🧟",Farscape | Plex (US)
 https://jmp2.uk/plex-643054b1fc3be59477853717-635195e9ccee3e1547a8831a.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGcYNYXh/fearf.jpg" group-title="Mas Series 🧟",Fear Factor | Tubi [Abre con VLC] (US)
-
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MGcYNYXh/fearf.jpg" group-title="Mas Series 🧟",Fear Factor | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951130/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951130&ads.xumo_streamId=99951130&ads.channelId=99951130&ads.channelName=FearFactor&ads.caid=FearFactor&ads.csid=xumo_desktopweb_FearFactor_ssai&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3542&ads.xumo_contentName=FearFactor&ads.xumo_providerId=3542&ads.xumo_providerName=FearFactor&ads.asnw=&ads.xumo_channelName=FearFactor&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-7&ads._fw_content_language=en&ads._fw_content_rating=TV-14&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Mpbvqz0W/for.jpg" group-title="Mas Series 🧟",Forensic Files | FilmRise (CA)
 https://jmp2.uk/stvp-CAAJ2700012PP
@@ -6404,9 +6418,6 @@ https://xumo-xumoent-ch833-p47sj.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bJK74KZf/las3m.jpg" group-title="Mas Series 🧟",Las Tres Mellizas | Rakuten (ES)
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads._fw_app_bundle=com.rakuten.tv&ads._fw_app_store_url=rakuten.tv&ads._fw_content_category=IAB1&ads._fw_content_genre=children%2Canimation&ads._fw_content_language=es&ads._fw_content_rating=tv-pg&ads._fw_deviceMake=&ads._fw_device_model=&ads._fw_devicetype=3-connected_tv&ads._fw_gdpr=1&ads._fw_gdpr_consent=&ads._fw_is_lat=1&ads._ifa_type=&ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.appName=RakutenTV&ads.app_version=&ads.brand_name=&ads.caid=IndigeniusSpanish&ads.content_livestream=0&ads.csid=zeus_es_lastresmellizas_ssai&ads.gam_correlator=&ads.google_ad_manager_nonce=&ads.inv_partner_domain=rakuten.tv&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.prodq=1&ads.rakuten_content_type=live_channels&ads.rakuten_device_type=web&ads.rakuten_device_year=&ads.rakuten_env=prod&ads.rakuten_market=es&ads.rakuten_pod_type=playerpage_midroll&ads.rakuten_rtv_content_id=6976&ads.rakuten_streaming_id=57286be6-9a70-4f19-95b3-5571c150013f&ads.rakuten_user_type=visitor&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.xumo_channelId=88883128&ads.xumo_channel_id=88883128&ads.xumo_contentId=1865&ads.xumo_contentName=IndigeniusKids&ads.xumo_ifa=&ads.xumo_ifaType=ppid&ads.xumo_providerId=1865&ads.xumo_providerName=las-tres-mellizas-spa-rakutentv&ads.xumo_streamId=88883128
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXPt5f92/tom.jpg" group-title="Mas Series 🧟",Tom Sawyer (LATAM)
-
-
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/7PT6shrw/ur.jpg" group-title="Mas Series 🧟",La Ursurpadora (LATAM)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/tTPgTRbh/cow.jpg" group-title="Mas Series 🧟",La Vaca y El Pollito (LATAM)
@@ -6532,6 +6543,9 @@ https://jmp2.uk/stvp-ESAJ380000226
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0j3r3MdY/mu.jpg" group-title="Mas Series 🧟",Mutant X | Plex (ES)
 https://jmp2.uk/plex-643054b1fc3be59477853717-656237c55dbccec83a87b649.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5ypjBNmw/my.jpg" group-title="Mas Series 🧟",My Litle Pony | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951442/hls/8-9-6766.m3u8?includeAssetTags=true&ads.xumo_channelId=99951442&ads.xumo_streamId=99951442&ads.channelId=99951442&ads.channelName=HasbroMyLittlePony&ads.caid=HasbroMyLittlePony&ads.csid=xumo_desktopweb_HasbroMyLittlePony_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=4260&ads.xumo_contentName=HasbroMyLittlePony&ads.xumo_providerId=4260&ads.xumo_providerName=HasbroMyLittlePony&ads.asnw=&ads.xumo_channelName=HasbroMyLittlePony&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/cH1XV7DY/myt.jpg" group-title="Mas Series 🧟",Mythbusters (UK)
 https://jmp2.uk/stvp-GB200005LI
 
@@ -6609,10 +6623,14 @@ https://jmp2.uk/stvp-GBBD2500002QC
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MK53YDYB/poke.jpg" group-title="Mas Series 🧟",Pokémon (LATAM)
 https://183.giatvcdn.com/giatvplayout7/giatv-211854/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/MK53YDYB/poke.jpg" group-title="Mas Series 🧟",Pokémon | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951558/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951558&ads.xumo_streamId=99951558&ads.channelId=99951558&ads.channelName=WildbrainPokemon&ads.caid=WildbrainPokemon&ads.csid=xumo_web_WildbrainPokemon_ssai&ads.genre=Entertainment,Family,GV&ads._fw_content_genre=Entertainment,Family,GV&ads._fw_coppa=1&ads.xumo_contentId=4456&ads.xumo_contentName=WildbrainPokemon&ads.xumo_providerId=4456&ads.xumo_providerName=WildbrainPokemon&ads.asnw=&ads.xumo_channelName=WildbrainPokemon&ads._fw_h_x_country=US&ads._fw_ifa_type=&ads._fw_did=9ae2308d-43e7-45aa-8a31-49e87dfa9ab6&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/28RKszJf/por.jpg" group-title="Mas Series 🧟",Portlandia (US)
 https://jmp2.uk/stvp-USBD12000038K
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdvLHzhQ/pow.jpg" group-title="Mas Series 🧟",Power Rangers (LATAM)
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/pdvLHzhQ/pow.jpg" group-title="Mas Series 🧟",Power Rangers | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951441/hls/8-9-6768.m3u8?includeAssetTags=true&ads.xumo_channelId=99951441&ads.xumo_streamId=99951441&ads.channelId=99951441&ads.channelName=HasbroPowerRangers&ads.caid=HasbroPowerRangers&ads.csid=xumo_desktopweb_HasbroPowerRangers_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=4258&ads.xumo_contentName=HasbroPowerRangers&ads.xumo_providerId=4258&ads.xumo_providerName=HasbroPowerRangers&ads.asnw=&ads.xumo_channelName=HasbroPowerRangers&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/kGdf1bgN/prop.jpg" group-title="Mas Series 🧟",Property & Reno | Glewed TV (US)
 https://linear-476.frequency.stream/dist/glewedtv/476/hls/master/playlist.m3u8
@@ -6622,6 +6640,9 @@ https://jmp2.uk/stvp-US270000298
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J4Thck8P/rabi.jpg" group-title="Mas Series 🧟",Rabbids | La Invasion (LATAM)
 https://jmp2.uk/stvp-ESBD2300003S5
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nzYyrsHj/ra.jpg" group-title="Mas Series 🧟",Rainbow Rangers | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991283/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991283&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=Ameba&ads.csid=xumo_desktopweb_Ameba_ssai&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_coppa=1&ads.genre=Family%2CComedy%2CAnimation&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_genre=Kids&ads._fw_content_rating=TV-Y&ads.xumo_contentId=213&ads.xumo_contentName=Ameba&ads.xumo_providerId=213&ads.xumo_providerName=Ameba&ads._fw_deviceMake=&ads._fw_device_model=&ads.channelId=99991283&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appName=xumo&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rpJ2kMJK/ram.jpg" group-title="Mas Series 🧟",Ranma 1/2 (LATAM)
 
@@ -6674,6 +6695,9 @@ https://xumo-xumoent-vc-111-0pd1g.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/C5yB85v3/scooby.jpg" group-title="Mas Series 🧟",Scooby Doo | Opción 2 (LATAM)
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/wMprd9LD/se.jpg" group-title="Mas Series 🧟",Sesame Street | Xumo (US)
+https://d38d8jwr5u7ckx.cloudfront.net/v1/master/2235ea0b65a152869ea53a8429808cfe476767a6/test-xumo-linear-main-hlsv3-ams/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951595&ads.xumo_streamId=99951595&ads.channelId=99951595&ads.asnw=&ads.caid=CricketMediaSesameStreet&ads.csid=xumo_web_CricketMediaSesameStreet_ssai&ads._fw_coppa=1&ads.xumo_contentId=4536&ads.xumo_contentName=CricketMediaSesameStreet&ads.xumo_providerId=4536&ads.xumo_providerName=CricketMediaSesameStreet&ads.channelName=CricketMediaSesameStreet&ads._fw_ifa_type=&ads._fw_did=f98ea1b1-7d7d-4421-8d52-2d0f7acf10ab&ads.amznappId=&ads.lat=&ads.lon=&ads.os=&ads.osv=&ads._fw_is_lat=0&ads._fw_us_privacy=&ads.genre=&ads._fw_content_category=&ads._fw_content_language=en&ads._fw_content_genre=&ads._fw_content_rating=&ads._fw_deviceMake=GitHubAction&ads._fw_device_model=PythonScript&ads.xumo_platform=web&ads.site_id=&ads.appVersion=1.0.0&ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads.appName=xumo
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PxH162j2/sh.jpg" group-title="Mas Series 🧟",Shades of Black | Samsung TV Plus (US)
 https://jmp2.uk/stvp-USBC1000004G8
 
@@ -6695,6 +6719,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210702/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/9fVfG9X0/sto.jpg" group-title="Mas Series 🧟",Storage Wars: LA | by A&E (US)
 https://jmp2.uk/stvp-USBD1700006T2
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/7PBxnckY/st.jpg" group-title="Mas Series 🧟",Strawberry Shortcake | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951561/hls/master.m3u8?ads.xumo_channelId=99951561&ads.xumo_streamId=99951561&ads.channelId=99951561&ads.channelName=WildbrainStrawberryShortcake_us&ads.xumo_channelName=WildbrainStrawberryShortcake&ads.caid=WildbrainStrawberryShortcake&ads.csid=xumo_desktopweb_WildbrainStrawberryShortcake_ssai&ads.genre=Animation,Family,Fantasy,Adventure,Comedy,CP,EA,GD,IAB1,IAB1-7,IAB6,IAB5,IAB9&ads._fw_content_genre=Animation,Family,Fantasy,Adventure,Comedy,CP,EA,GD,IAB1,IAB1-7,IAB6,IAB5,IAB9&ads._fw_coppa=1&ads.xumo_contentId=4468&ads.xumo_contentName=WildbrainStrawberryShortcake&ads.xumo_providerId=4468&ads.xumo_providerName=WildbrainStrawberryShortcake&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_rating=TV-Y&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=XumoPlay&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Y0PSGdb3/cap.jpg" group-title="Mas Series 🧟",Super Campeones (LATAM)
 
@@ -6719,6 +6746,9 @@ https://jmp2.uk/stvp-CH500000481
 https://jmp2.uk/stvp-DE4800001Y8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZNBS47t/Teletubbies.jpg" group-title="Mas Series 🧟",Teletubbies (IT)
 https://jmp2.uk/stvp-IT480000143
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RZNBS47t/Teletubbies.jpg" group-title="Mas Series 🧟",Teletubbies | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991761/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99991761&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads.asnw=&ads.caid=WildBrain&ads.csid=xumo_desktopweb_WildBrain_ssai&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_coppa=1&ads.genre=Family%2CComedy%2CAnimation&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_genre=Kids&ads._fw_content_rating=TV-Y&ads.xumo_contentId=1854&ads.xumo_contentName=WildBrain&ads.xumo_providerId=1854&ads.xumo_providerName=WildBrain&ads._fw_deviceMake=&ads._fw_device_model=&ads.channelId=99991761&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appName=xumo&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zDPqGpbS/theb.jpg" group-title="Mas Series 🧟",The Big Bam Theory (LATAM)
 
@@ -6755,10 +6785,16 @@ https://live-manifest.production-public.tubi.io/live/0e38deb7-55a8-4ae3-a6a7-295
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/NMLZYhCN/the.jpg" group-title="Mas Series 🧟",The New Detectives (US)
 https://jmp2.uk/stvp-USAJ3504547A
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/vB1qncLQ/ozzy.jpg" group-title="Mas Series 🧟",The Osbournes | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951408/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951408&ads.xumo_streamId=99951408&ads.channelId=99951408&ads.channelName=BanijayTheOsbournes&ads.caid=BanijayTheOsbournes&ads.csid=xumo_desktopweb_BanijayTheOsbournes_ssai&ads.genre=Reality&ads._fw_content_genre=Reality&ads._fw_coppa=0&ads.xumo_contentId=4221&ads.xumo_contentName=BanijayTheOsbournes&ads.xumo_providerId=4221&ads.xumo_providerName=BanijayTheOsbournes&ads.asnw=&ads.xumo_channelName=BanijayTheOsbournes&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-7&ads._fw_content_language=en&ads._fw_content_rating=TV-MA&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mrJ4MHNh/Petc.jpg" group-title="Mas Series 🧟",The Pet Collective | Samsung TV Plus (US)
 https://jmp2.uk/stvp-ESAJ4500016BH
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RFpMgYBC/pet.jpg" group-title="Mas Series 🧟",The Pet Collective | 2 (ES)
 https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3xN9DkZr/thep.jpg" group-title="Mas Series 🧟",The Price Is Right | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951125/hls/playlist.m3u8?includeAssetTags=true&ads.xumo_channelId=99951125&ads.xumo_streamId=99951125&ads.channelId=99951125&ads.channelName=FreemantleThePriceisRight&ads.caid=FreemantleThePriceisRight&ads.csid=xumo_desktopweb_FreemantleThePriceisRight_ssai&ads.genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_content_genre=GameShow,Game,Quiz,QG,QP,Entertainment&ads._fw_coppa=0&ads.xumo_contentId=3546&ads.xumo_contentName=FreemantleThePriceisRight&ads.xumo_providerId=3546&ads.xumo_providerName=FreemantleThePriceisRight&ads.asnw=&ads.xumo_channelName=FreemantleThePriceisRight&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB1-7&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bgq8mNg/ther.jpg" group-title="Mas Series 🧟",The Rifleman | Tubi [Abre con VLC] (US)
 https://live-manifest.production-public.tubi.io/live/a4fbd2ea-9b37-4cad-86fb-221be1efbc9f/playlist.m3u8
@@ -6775,10 +6811,15 @@ https://jmp2.uk/stvp-USBD1200004NS
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/8kZpZCdC/tod.jpg" group-title="Mas Series 🧟",Todo Crimen | Samsung TV Plus (ES)
 https://jmp2.uk/stvp-ES1600004JV
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/kXPt5f92/tom.jpg" group-title="Mas Series 🧟",Tom Sawyer (LATAM)
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PrpHcfg8/tomjerry.jpg" group-title="Mas Series 🧟",Tom y Jerry (LATAM)
 https://hls.chiletvapp.com/tomyjerry/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/PrpHcfg8/tomjerry.jpg" group-title="Mas Series 🧟",Tom y Jerry | 2 (LATAM)
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHT1dRHq/tra.jpg" group-title="Mas Series 🧟",Transformers | Xumo (US)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951443/hls/8-9-6767.m3u8?includeAssetTags=true&ads.xumo_channelId=99951443&ads.xumo_streamId=99951443&ads.channelId=99951443&ads.channelName=HasbroTransformers&ads.caid=HasbroTransformers&ads.csid=xumo_desktopweb_HasbroTransformers_ssai&ads.genre=Entertainment&ads._fw_content_genre=Entertainment&ads._fw_coppa=1&ads.xumo_contentId=4261&ads.xumo_contentName=HasbroTransformers&ads.xumo_providerId=4261&ads.xumo_providerName=HasbroTransformers&ads.asnw=&ads.xumo_channelName=HasbroTransformers&ads._fw_h_x_country=US&ads._fw_ifa_type=dpid&ads._fw_did=127c108e-ab01-896b-023e-5bf55a234b53&ads.amznappId=[AMZN_APP_ID]&ads.lat=[LAT]&ads.lon=[LON]&ads.os=[OS]&ads.osv=[OS_VERSION]&ads._fw_is_lat=1&ads._fw_us_privacy=1YNN&ads._fw_content_category=IAB6&ads._fw_content_language=en&ads._fw_content_rating=TV-PG&ads._fw_deviceMake=&ads._fw_device_model=&ads.xumo_platform=desktopweb&ads.site_id=26840&ads.appVersion=2.33.1&ads._fw_app_bundle=&ads._fw_app_store_url=&ads.appName=xumo&ads.site_name=XumoPlay&ads.site_page=play.xumo.com
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/yYRYdFF5/fullhouse.jpg" group-title="Mas Series 🧟",Tres por Tres (LATAM)
 
@@ -10144,8 +10185,6 @@ https://jmp2.uk/plu-62ac50e92c48f900071444c9.m3u8
 https://jmp2.uk/plu-656df599c0fc8800089c75ab.m3u8
 #EXTINF:-1 tvg-id="604f8f8622166000071a929f" tvg-logo="https://images.pluto.tv/channels/604f8f8622166000071a929f/colorLogoPNG.png" group-title="Pluto TV | Gran Bretaña",BET | Pluto TV
 https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8
-#EXTINF:-1 tvg-id="62ac405b3874370007419b7f" tvg-logo="https://images.pluto.tv/channels/62ac405b3874370007419b7f/colorLogoPNG.png" group-title="Pluto TV | Gran Bretaña",Barney & Friends
-https://jmp2.uk/plu-62ac405b3874370007419b7f.m3u8
 #EXTINF:-1 tvg-id="65a7b01907e03a0008913e8f" tvg-logo="https://images.pluto.tv/channels/65a7b01907e03a0008913e8f/colorLogoPNG.png" group-title="Pluto TV | Gran Bretaña",Best of Dr. Phil
 https://jmp2.uk/plu-65a7b01907e03a0008913e8f.m3u8
 #EXTINF:-1 tvg-id="611f85396abc84000738417b" tvg-logo="https://images.pluto.tv/channels/611f85396abc84000738417b/colorLogoPNG.png" group-title="Pluto TV | Gran Bretaña",Beyond Belief: Fact or Fiction
