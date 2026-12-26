@@ -14228,6 +14228,10 @@ https://jmp2.uk/stvp-USBD300008G1
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/d1Z4QV62/bravo.jpg" group-title="Estados Unidos",Bravo (US)
 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/HsSLB9B9/canal57.jpg" group-title="Estados Unidos",Canal 57 | Miami (US)
+https://stream-167790.castr.net/6189746bccf0424c112f5476/live_109148e0970a11f1ad071d31717a2cac/index.fmp4.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rmLZ2H82/cbs-us.jpg" group-title="Estados Unidos",CBS (US)
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvqxxFpk/CBSNEWS.jpg" group-title="Estados Unidos",CBS News | Baltimore (US)
